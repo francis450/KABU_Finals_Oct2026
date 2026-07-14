@@ -1,0 +1,65 @@
+KABARAK UNIVERSITY
+UNIVERSITY EXAMINATIONS
+MAIN CAMPUS
+FIRST SEMESTER, 2022 ACADEMIC YEAR
+EXAMINATION FOR THE DEGREE OF BACHELOR OF SCIENCE IN TELECOMMUNICATIONS, BACHELOR OF EDUCATION SCIENCE, BACHELOR OF SCIENCE (GENERAL), BACHELOR OF SCIENCE IN COMPUTER SCIENCE
+PHYS 120: BASIC ELECTRONICS
+STREAM: Y1S1/Y1S2 TIME: 11:30-1:30PM
+EXAMINATION SESSION: JAN.-APRIL DATE: 13/04/2022
+INSTRUCTIONS TO CANDIDATES
+Answer Question 1 and any other two questions in the answer booklet provided. 
+Do not write on your question papers. All rough work should be done in your answer booklet.
+Clearly indicate which question you are answering.
+Write neatly and legibly.
+Edit your work for language and grammar errors.
+Follow all the instructions in the answer booklet
+SECTION A: (COMPULSORY) TOTAL MARKS FOR THIS SECTION IS 30.
+You may need the following:
+-Boltzmann’s constant = KB = 1.38 x 10-38 J/K
+-Fundamental charge q = 1.6x10-19 C
+1. a)Define Band Gap. [1 Mark]
+In Figure 1, band gap diarams for diferent categories of materials are shown. Indicate the type of category each one represents. [3 Marks]
+Figure 1
+Describe the structure of semicoductors mention and and how they can be converted to P-type. [6 Marks]
+Determine of a transistor if IE =2.8 mA and IB =20A. [2 Marks]
+Figure 2 is a voltage regulator.
+Which element dictates the maximum level of source voltage? [1 Mark]
+Assume the input is 30 volts DC. Estimate the output. [2 Marks]
+Explain the operation of the circuit. [3 Marks]
+Figure 2
+f)Name any two common semiconductors.[2 Marks]
+g)For Figure 3,
+i)Give the name of the circuit[1 Mark]
+ii)Determine the voltages in each capacitor.[4 Marks]
+Figure 3
+f)Using a diagram, explain the operation of N channel JFET.[5 Marks]
+SECTION B. TOTAL MARKS FOR THIS SECTION IS 40.
+ANSWER ANY TWO QUESTIONS FROM THIS SECTION. EACH QUESTION IN THIS SECTION CARRIES 20 MARKS.
+2. a)Give two examples for each of the following:
+Donor impurity.[2 Marks]
+Acceptor impurity.[2 Marks]
+ b)Draw a circuit you used in the lab to determine the Diode characteristics.[2 Marks]
+Sketch the typical forward and reverse current –voltage characteristics of a diode. 
+ [2 Marks]
+d)Consider a pn junction at T = 300 K in which IS = 10-14 A. Find the diode current for forward bias vF = +0.70 V and reverse bias vR = -0.70 V. Which of the two currents is smaller and why?[5 Marks]
+Draw the load line and locate the Q point for Figure 4. Assuming VBE = 0.6V.
+ [7 Marks]
+Figure 4
+3. a)Explain the formation of depletion layer in semiconductors. [3 Marks]
+b)Calculate the built-in potential barrier of a pn junction.Consider a silicon pn junction at T = 300 K, doped Na = 1016 cm-3 in the p-region, Nd = 1017 cm-3 in the n-region and ni = 1.5 x 1010 cm-3.take q=1.6x10-19c [4 Marks]
+A Fixed Bias circuit is presented in Figure 5.
+Show that the bias method is unstable. [5 Marks]
+Draw its load line and mark the Q-point. (Take VBE=7 V). [8 Marks]
+Figure 5
+4.a)Figure 6 is a circuit for lighting an LED.
+i)Explain the circuit operation.[3 Marks]
+ii)Compute the maximum current through the LED. Assume the transistor has VBE =0.6V and gain = 90.[5 Marks]
+Figure 6
+b)State 3 differences between FETs and BJTs[4 Marks] 
+c)Name the FOUR operating modes of a transistor and its corresponding bias conditions to achieve them.[8 Marks]
+a) Draw a well-biased circuit of an n-channel JFET and sketch the transfer curve
+defined by IDSS =12 mA and VP= 6 V.[6 Marks]
+The 2N5459 JFET has IDSS = 9 mA and VGS(off) =-8 V. Using these values, determine the drain current for forVGS = 0 V, -1V and –4 V volts. [5 Marks]
+Using a circuit diagram, describe operation of a 4-doide full wave rectifier. 
+[6 Marks]
+The input to a full wave rectifier is Vs=340sin(100πt) and serves a load of 10. Find the current through the load.[3 Marks]

@@ -1,0 +1,91 @@
+KABARAK UNIVERSITY
+UNIVERSITY EXAMINATIONS
+MAIN CAMPUS
+THIRD SEMESTER 2023, ACADEMIC YEAR
+EXAMINATION FOR THE DEGREE OF BACHELOR OF EDUCATION
+SCIENCE, BACHELOR OF SCIENCE IN COMPUTER SCIENCE, 
+BACHELOR OF SCIENCE IN TELCOMMUNICATIONS, BACHELOR OF SCIENCE
+PHYS 120: BASIC ELECTRONICS
+STREAM:Y1/S2 - REGULARTIME: 11:30-1:30PM 
+EXAMINATION SESSION: DEC DATE:5/12/2023
+INSTRUCTIONS TO CANDIDATES
+Answer Question 1 and any other two questions in the answer booklet provided. 
+Do not write on your question papers. All rough work should be done in your answer booklet.
+Clearly indicate which question you are answering.
+Write neatly and legibly.
+Edit your work for language and grammar errors.
+Follow all the instructions in the answer booklet
+List of constants
+Fundamental Charge q = 1.602 x 10-19C
+Boltzmann’s constant KB=1.38x10-23J/k
+SECTION A: (COMPULSORY) TOTAL MARKS FOR THIS SECTION IS 30.
+1. (a)Draw the circuit symbols of the following devices:
+PNP1 mark
+NPN1 mark
+N-Channel JFET1 mark
+Name THREE excitation mechanisms for semiconductors.3 marks
+Give reasons for the following:
+Silicon is used to convert sunlight to electrify but wood cannot. Explain why? 
+ 2 marks
+Semiconductors have negative temperature coefficient of resistance. 2 marks
+You are given figure 1 below. Copy the diagram and label it to obtain
+pnp transistor 2 mark
+npn transistor 2 mark
+Figure 1
+Determine of atransistor if IE 2.8 mA and IB =20A.2 marks
+In Figure 2, Vin = 12 Volts. 
+Give the name of the circuit.1 mark
+Explain the operation of the circuit.3 marks
+Find voltage across AB if Vm = 340 V.2 marks
+Figure 2
+Figure 3 shows a dark activated relay. The 100K pot is used to adjust the sensitivity of device by controlling current flow through the phototransistor. Explain its operation.3 marks
+Figure 3
+ For the figure 4, 
+Explain the circuit operation.2 marks
+Calculate the output current.3 marks
+Figure 4 
+SECTION B. TOTAL MARKS FOR THIS SECTION IS 40.
+ANSWER ANY TWO QUESTIONS FROM THIS SECTION. EACH QUESTION IN THIS SECTION CARRIES 20 MARKS.
+a)Describe the doping of a pure semiconductor to achieve p-type.4 marks
+b)Explain how the barrier potential develops in a PN junction.3 marks
+c)With the aid of I/V characteristics of a Si, explain the following terms:
+i.Threshold voltage2 marks
+ii.Breakdown voltage2 marks
+d)Describe an experiment for determining the characteristics of a rectifier diode.9 marks
+a)Draw a biased circuit of a JFET operated in depletion mode. 2 marks
+b)For Vgs = 0, sketch the drain current versus VDS curve. Mark and explain the following:
+IDSS 
+Vp
+Breakdown region
+Ohmic region8 marks
+ c)Draw simple circuits for the npn BJT circuit showing the appropriate biasing for:-
+i.Common base2 marks
+ii.Common emitter2 marks
+ d)For the circuit shown below (Figure 5), =100, VBE = 0.5 V and VCC = 15 V. 
+i.Find the transistor currents IB, IC and IE.3 marks
+ii.Draw the load-line and mark the Q-point3 marks
+Figure 5 
+4a)State the origin of minority charge carriers in semiconductors.1 mark
+b)Explain any two disadvantages of BJTs over FETs.4 marks
+c)Draw the output voltage waveforms for the circuit labelled Figure 6.
+2 marks
+Figure 6
+ d) State the biasing conditions to be imposed to a BJT to operate in: 
+Cutoff2 marks
+Saturation 2 marks
+Active linear mode. 2 marks
+Describe the structure of semicoductors mention how they can be converted to P-type.4 marks
+Figure 7 is a voltage regulator
+Which element dictates the maximum level of source voltage?1 mark
+Assume the input is 30 volts DC. Estimate the output.2 marks
+Figure 7
+5. a)Name any two common semiconductors.2 marks
+ b)For Figure 8,
+i)Give the name of the circuit1 mark
+ii)Determine the voltages in each capacitor.4 marks
+Figure 8 
+c)Calculate the built-in potential barrier of a pnjunctionat T = 300 K, doped NA = 1016 cm-3 in the p-region, ND = 1017 cm-3 in the n-region and ni = 1.5 x 1010 cm-3.4 marks
+A Fixed Bias circuit is presented in Figure 9.
+Show that the bias method is unstable.4 marks
+Draw its load line and mark the Q-point. (Take VBE=0.7 V).5 marks
+Figure 9

@@ -1,0 +1,84 @@
+216664221848600
+KABARAK UNIVERSITY
+UNIVERSITY EXAMINATIONS
+MAIN CAMPUS
+SECOND SEMESTER, 2025 ACADEMIC YEAR
+EXAMINATION FOR THE DEGREE OF BACLELOR OF SCIENCE IN
+TELECOMMNICATIONS, BACHELOR OF EDUCATION SCIENCE, BACHELOR OF SCIENCE, BACHELOR OF SCIENCE IN TELECOMMUNICATIONS, BACHELOR OF SCIENCE IN COMPUTER SCIENCE
+PHYS 120: BASIC ELECTRONICS
+STREAM: Y1S1/Y1S2 TIME: 2:00-4:00 PM
+EXAMINATION SESSION: MAY-AUGUST DATE: 30/07/2025
+INSTRUCTIONS TO CANDIDATES
+Answer Question 1 and any other two questions in the answer booklet provided. 
+Do not write on your question papers. All rough work should be done in your answer booklet.
+Clearly indicate which question you are answering.
+Write neatly and legibly.
+Follow all the instructions in the answer booklet
+You may find the following constants useful:
+Boltzmann constant kB = 1.38×10−23 joules per kelvin.
+Elementary charge q = 1.602×10−19 C. 
+Room Temperature = 300 Kelvin
+SECTION A: (Compulsory) TOTAL MARKS FOR THIS SECTION IS 30. 
+QUESTION ONE:
+ a)Define a semiconductor and give one example.[2 Marks]
+b)Define the energy band gap in a semiconductor, and briefly explain its importance[3 Marks]
+c)What is meant by a "hole" in semiconductor physics and why is it considered to have a positive charge? [2 Marks]
+ d)Explain what is meant by the "threshold voltage" of a diode? [1 Mark]
+How does a Zener diode differ from a regular diode in application? [1 Mark]
+Study Figure 1 and answer the questions that follow: 
+Figure 1
+Give the name of the circuit. [1 Mark]
+Upon connection to and oscilloscope the output was found to be as shown in Figure 2. Explain the likely cause. [2 Marks]
+Figure 2
+In Figure 3, Vin = 10 Volts. 
+Give the name of the circuit. [1 Mark]
+Explain the operation of the circuit.[2 Marks]
+Find voltage across the four capacitors.[4 Marks]
+Figure 3
+Draw symbols of the following devices:
+Zener diode[1 Mark]
+II.Rectifier diode[1 Mark]
+ III.LED[1 Mark]
+A base current of 50 μA is applied to the transistor in Figure 4, and a voltage of 5 V is dropped across RC. Determine the DC of the transistor. Take VBE to be 0.5V.[3 Marks]
+Figure 4
+j)A PN junction has NA=1020 cm-3 and ND =1017cm-3. What is its built in potential at 320K if Ni=1020 cm-3 .[3 Marks]
+ k)Determine of a transistor if IE =2.8 mA and IB =20A.[2 Marks]
+SECTION B. TOTAL MARKS FOR THIS SECTION IS 40.
+ANSWER ANY TWO QUESTIONS FROM THIS SECTION. EACH QUESTION IN THIS SECTION CARRIES 20 MARKS.
+QUESTION TWO:
+State one practical application of a P-N junction diode and briefly explain how it works. [3 Marks]
+Compare and contrast half-wave and full-wave rectifiers in terms of circuitry, output waveforms, efficiency and output voltage. Support your answer with formulas and circuit diagrams. [6 Marks]
+Sketch a simple I-V characteristic curve of a P-N junction diode and label the forward and reverse bias regions. [2 Marks]
+A silicon diode is forward biased with a voltage of 0.7 V. If the reverse saturation current is 10 nA, calculate the diode currentat room temperature 
+ (T = 300 K).[3 Marks]
+Define doping and describe the mechanism of formation of a p-type semiconductor. [6 Marks] 
+QUESTION THREE:
+Draw pnp transistor and show its potentials (voltages). [3 Marks]
+Using a sketch of a typical I/V BJT characteristics, mark the following 
+ operating regions and state the durable biasing conditions:
+Cutoff[2 Marks]
+Saturation [2 Marks]
+Active linear mode. [2 Marks]
+Draw simple circuits for the npn BJT circuit showing the appropriate biasing for:-
+Common base[2 Marks]
+Common emitter[2 Marks]
+For the circuit shown below (figure 5), =100, VBE = 0.5 V and VCC = 15 V. 
+ (i)Find the transistor currents IB, IC and IE.[4 Marks]
+ (iii)Draw the load-line and mark the Q-point[3 Marks]
+Figure 5
+ 
+QUESTION FOUR:
+State ONE difference between the output characteristics of a BJT and a FET. 
+ [2 Marks]
+Name the THREE terminals of a bipolar junction transistor (BJT) and state their function in brief. [6 Marks]
+What is meant by active mode in a BJT and why is it important? [2 Marks]
+For the part of the radio circuit is given below (Figure 6). The gain βDc of TR2 transistor is 90.Assuming VBE =0 for all transistors used, find:
+Current flowing through R4.[4 Marks]
+VCE of TR2.[3 Marks]
+Draw the load line associated with TR2.[3 Marks]
+Figure 6
+QUESTION FIVE:
+ a)With the aid of a diagram, explain how the Gate voltage controls current flow in a JFET. [6 Marks]
+b)Describe an experiment for determining the Current-voltage characteristics of a diode. [6 Marks]
+Describe the operation of LED and explain how the band gap plays a crucial role in determining the LED colour.[4 Marks]
+ A pn junction has NA=1019 cm-3 and ND =1018cm-3. If ni = 1020 cm-3 find its built in potential 300 K. Find the barrier potential.[4 Marks]

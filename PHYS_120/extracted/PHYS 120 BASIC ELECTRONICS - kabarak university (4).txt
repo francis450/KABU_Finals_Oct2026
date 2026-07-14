@@ -1,0 +1,74 @@
+center952500
+ KABARAK UNIVERSITY
+UNIVERSITY EXAMINATIONS
+MAIN CAMPUS
+ FIRST SEMESTER 2024 ACADEMIC YEAR
+EXAMINATION FOR THE DEGREE OF BACHELOR OF SCIENCE OF TELECOMMUNICATIONS, BACHELOR OF SCIENCE IN COMPUTER SCIENCE, BACHELOR OF EDUCATION SCIENCE
+ PHYS 120: BASIC ELECTRONICS
+STREAM: Y1S2 –REGULAR TIME: 9:00-11:00AM
+EXAMINATION SESSION: JAN.-APRIL DATE: 11/04/2024
+INSTRUCTIONS TO CANDIDATES
+Answer Question 1 and any other two questions in the answer booklet provided. 
+Do not write on your question papers. All rough work should be done in your answer booklet.
+Clearly indicate which question you are answering.
+Write neatly and legibly.
+Edit your work for language and grammar errors.
+Follow all the instructions in the answer booklet
+SECTION A: (COMPULSORY) TOTAL MARKS FOR THIS SECTION IS 30.
+1. a)Explain how the bandgap can be used to distinguish between conductors, semiconductors and insulators.6 Marks
+b)With regard to BJT, explain why the collector is normally made larger than the other two regions.2 Marks
+Draw symbols of the following devices:
+Zener diode1 Mark
+Rectifier diode1 Mark
+LED1 Mark
+Explain the formation of energy bands in solids.3 Marks
+Describe an experiment for determining the Current-voltage characteristics of a diode. 
+6 Marks
+State the role of all the V1, V2, R1 and R2 in the Figure. 1.4 Marks
+Figure. 1.
+State any TWO advantages of FETs over BJTs.2 Marks
+In Figure 2, RB = 100k, VBE =0.6V and DC = 100. Show that saturation current and cutoff voltages are as indicated on the graph.4 Marks
+Figure 2
+SECTION B. TOTAL MARKS FOR THIS SECTION IS 40.
+ANSWER ANY TWO QUESTIONS FROM THIS SECTION. EACH QUESTION IN THIS SECTION CARRIES 20 MARKS.
+2. a)State the advantage of Voltage divider bias over other biasing methods. 1 Mark
+ 
+ b)Illustrate a voltage divider bias circuit and its equivalent circuit.4 Marks
+ c) For the radio circuit is given below (Figure 3):
+Identify the transistor connection mode used in the amplifying stages 1 Mark 
+ 
+Explain why several stages of amplification were used.2 Marks
+ 
+Name the biasing method used for TR2 and TR3.2 Marks
+ 
+The typical gain βDc of TR2 transistor is 90. Assuming VBE =0 for all transistors used, find for the 2nd stage of amplification:
+Current flowing through R4.4 Marks
+VCE of TR2.3 Marks
+Draw the load line associated with TR2.3 Marks
+Figure 3
+3. a)Explain the formation of depletion layer in a pn junction.4 Marks
+A pn junction has NA=1019 cm-3 and ND =1018cm-3. If ni = 1020 cm-3 find its built in potential 300 K 4 Marks
+In Figure 4, Vin = 10 Volts. 
+Give the name of the circuit.1 Mark 
+Explain the operation of the circuit.2 Mark 
+Find voltage across the four capacitors.4 Mark
+Figure 4
+d)Give arbitrary input and output I/V characteristics for an npn transistor connected in CE mode and state One advantage of CE mode over CB mode.5 Marks
+4. a) Give two examples for each of the following:
+Donor impurity.2 Marks
+Acceptor impurity.2 Marks
+Draw typical transistor characteristics of a common emitter mode and mark the following regions.
+Saturation 2 Marks
+Cut- off2 Marks
+Breakdown2 Marks
+For the circuit below (Fig 5): 
+Determine the Q point values.6 Marks
+Draw the loadline and mark the Q point4 Marks
+ Figure 5
+5. a) Figure 6 is a voltage regulator.
+Which element dictates the maximum level of source voltage?1 Mark
+Assume the input is 30 volts DC. Estimate the output.2 Marks
+Explain the opration of the circuit.4 Marks
+Figure 6
+b)Discuss the THREE operating modes of a transistor.9 Marks
+c)Describe the formation of p-type semiconductor.4 Marks
