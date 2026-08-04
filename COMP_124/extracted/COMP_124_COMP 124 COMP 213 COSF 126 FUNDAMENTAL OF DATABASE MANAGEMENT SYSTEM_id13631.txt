@@ -1,0 +1,142 @@
+KABARAK [pic]UNIVERSITY
+                           UNIVERSITY EXAMINATIONS
+                                 MAIN CAMPUS
+                     SECOND SEMESTER, 2024 ACADEMIC YEAR
+   EXAMINATION FOR THE DEGREE OF BACHELOR OF COMPUTER SCIENCE, BACHELOR OF
+              TELECOMMUNICATION & BACHELOR OF COMPUTER SECURITY
+
+    COMP 124/COMP 213/COSF 126: FUNDAMENTAL OF DATABASE MANAGEMENT SYSTEM
+
+
+STREAM: Y1/S2   - REGULAR                        TIME: 11:30-1:30PM
+EXAMINATION SESSION: MAY - AUGUST         DATE: 22/08/2024
+
+INSTRUCTIONS TO CANDIDATES
+   1. Answer Question 1 and any other two questions in the answer booklet
+      provided.
+   2. Do not write on your question papers. All rough work should be done in
+      your answer booklet.
+   3. Clearly indicate which question you are answering.
+   4. Write neatly and legibly.
+   5. Follow all the instructions in the answer booklet
+
+
+
+SECTION A:  (COMPULSORY) TOTAL MARKS FOR THIS SECTION IS 30.
+
+1.
+a) Explain two circumstance that would make organizations implement a
+   client server database architecture
+           (4 marks)
+b) Differentiate between the following terms as used in the database
+          i. COMMIT and ROLLBACK                             (2 marks)
+         ii. Strong entity and Weak entity                              (2
+             marks)
+        iii. Entity integrity and Referential Integrity
+             (2 marks)
+c) Interpret the following entity relationship diagram as used in database
+   design  (4 marks)
+   [pic]
+d) Write an SQL DDL command to create teams table described below
+   (4 marks)
+|Fieldname         |Datatype          |Size              |Required          |
+|Team_ID           |Number            |10                |Primary key       |
+|Fname             |Text              |20                |                  |
+|Credit_status     |Number            |4                 |                  |
+|Date_Reg          |Date              |                  |                  |
+
+e. Consider the following E-R diagram, which is a fragment of a favourite
+team statistics schema that captures the match and players :
+[pic]
+We want to translate “Match” into an SQL table and maintain the constraints
+in the ER diagram. Correctly complete the SQL statement
+            (4 marks)
+Explain the meaning of season_score                                     (1
+mark)
+Write SQL commands to insert four rows in the table above called match
+(4 marks)
+f.  Distinguish  between   the   output   of   SQL   statement   A   and   B
+(3 marks)
+A Select Distinct (Grade) From employees
+B Select Grade from employees
+
+SECTION B. TOTAL MARKS FOR THIS SECTION IS 40.
+ANSWER ANY TWO QUESTIONS FROM THIS SECTION.  EACH QUESTION IN THIS SECTION
+CARRIES 20 MARKS
+2.
+Object oriented data modeling centers around objects and classes. Describe
+THREE benefits and THREE weaknesses of this approach compared with more
+established relational database models
+                   (6 marks)
+With the aid of a diagram discuss the three tier database architecture
+ (6 marks)
+Describe three impact of threats to database
+(3 marks )
+Discuss five ways through which database protection can be achieved
+    (5 marks )
+
+
+
+
+3.
+a. Use the following query extract (Employees Details) to answer the
+   question that follow Employees Details
+   [pic]
+Write SQL statements to do the following.
+   i. To create the table above                                         (5
+      marks)
+  ii. Remove from table employee KIMATHI                            (3
+      marks)
+ iii. Regina Kimberly is now married                                    (4
+      marks)
+  iv. Provide a list of employees EMP numbers, fname, sname and  Basic pay
+      (3 marks)
+   v. List all employees’ whose age is not supplied using “IS NULL”
+      explicitly.   (5 marks)
+4.
+a) Draw an ER diagram for each of the following situations. On  the  diagram
+be sure to identify the cardinality,  existence,  and  optionality  of  each
+relationship.                 (12 marks)
+A. A company has a number of employees. Each employee  may  be  assigned  to
+one or more projects, or may not be assigned to a project.  A  project  must
+have  at  least  one  employee  assigned,  and  may have  several  employees
+assigned.
+B. A university has a large number of courses in its  catalog.  Each  course
+may have one  or  more other courses  as  pre-requisites,  or  may  have  no
+prerequisites.
+C. A college course may have one or more  scheduled  sections,  or  may  not
+have a scheduled section.
+D. A hospital patient has  a  patient  history.  Each  patient  has  one  or
+more history records (we assume that the initial  patient  visit  is  always
+recorded as  an  instance  of  the  history).  Each  patient  history record
+belongs to exactly one patient.
+b)
+A lecturer, identified by his or her number, name and room number, is respon
+sible for organizing anumber of course modules. Each module has a unique cod
+e and also a nameand each module can
+involve a number of lecturers who deliver part of it. A module is composed o
+f aseries of lectures andbecause of economic constraints and common
+sense, sometimes lectures on a given topic can be part of
+more than one module. A lecture has a time, room and date and
+is delivered by a lecturer and a lecturer
+may deliver more than one lecture. Students, identified by number and name,c
+an attend lectures and
+a student must be registered for a number of modules. We also store the date
+ onwhich the student
+first registered for that module. Finally, a lecturer acts as a tutor for a 
+number of students and each student has only one tutor.
+Design and draw an ER diagram that captures the information about this
+university  (8 marks)
+5.
+Describe the characteristics of a table that violates first normal form
+(1NF) and then describe how such a table is converted to 1NF.
+                   (5 marks)
+Examine the table shown below.
+[pic]
+i.  Why is this table not in 2NF?                                      (2
+   marks)
+ii.  Describe and illustrate the process of normalizing the data shown in
+   this table to third normal form (3NF).
+           (10 marks)
+iii.  Identify the primary, (alternate) and foreign keys in your 3NF
+   relations.      (3 marks)

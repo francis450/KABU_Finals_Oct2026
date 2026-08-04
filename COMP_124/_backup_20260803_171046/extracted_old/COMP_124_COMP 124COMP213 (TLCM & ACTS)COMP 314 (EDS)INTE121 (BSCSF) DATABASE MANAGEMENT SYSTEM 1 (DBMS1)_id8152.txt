@@ -1,0 +1,362 @@
+KABARAK                         UNIVERSITY
+
+UNIVERSITY EXAMINATIONS
+
+MAIN CAMPUS
+
+FIRST SEMESTER, 2023 ACADEMIC YEAR
+
+EXAMINATION FOR THE DEGREE OF BACHELOR OF SCIENCE IN COMPUTER SCIENCE; BACHELOR OF SCIENCE IN TELECOMMUNICATION; BACHELOR OF SCIENCE IN COMPUTER SECURITY AND FORENSICS.
+
+
+
+COMP 124/COMP213 (TLCM & ACTS)/COMP 314 (EDS)/INTE121
+
+(BSCSF):  DATABASE MANAGEMENT
+
+SYSTEM 1 (DBMS1)
+
+
+
+STREAM:	[Y1S2] REGULAR			        TIME: 9:00-11:00AM
+
+EXAMINATION SESSION: JAN.-APRIL                	DATE: 6/04/2023 
+
+VENUE: NEW MEETING FACILITY DOOR 4 	COPIES: 200
+
+
+
+INSTRUCTIONS TO CANDIDATES
+
+Answer Question 1 and any other two questions in the answer booklet provided. 
+
+Do not write on your question papers. All rough work should be done in your answer booklet.
+
+Clearly indicate which question you are answering.
+
+Write neatly and legibly.
+
+Follow all the instructions in the answer booklet
+
+
+
+
+
+
+
+
+SECTION A: (Compulsory) TOTAL MARKS FOR THIS SECTION IS 30.
+
+
+
+Using chen notations, represent the following ER concepts: -
+
+Composite attributes 							(2 Marks)
+
+Derived attributes	 							(2 Marks)
+
+ Multi-valued attributes 							(2 Marks)
+
+Given the following relation schema of the Employee relation:
+
+EMPLOYEE (EmpID, Fname, Lname, Age, Salary, DeptID)
+
+	Write SQL statements to: -
+
+Create a database called COMPANY.				(2 Marks)
+
+Create the EMPLOYEE relation. 					(2 Marks)
+
+ Rename the attribute Fname as FirstName. 			(2 Marks)
+
+Remove the table EMPLOYEE. 					(2 Marks)
+
+Show all students belonging to department Id 120 and 140.	(2 Marks)
+
+Show the total number of the employees.				(2 Marks)
+
+Draw and name the four notations used to represent data flow diagrams. 	(8 Marks)
+
+Draw the context diagram of the Kabarak University e-voting system.	(4 Marks)
+
+
+
+SECTION B. TOTAL MARKS FOR THIS SECTION IS 40.
+
+ANSWER ANY TWO QUESTIONS FROM THIS SECTION.  EACH QUESTION IN THIS SECTION CARRIES 20 MARKS.
+
+
+
+
+
+Explain the following concepts: -
+
+Relation Schema	 						(2 Marks)
+
+Candidate Key	 						(2 Marks)
+
+ Alternate Key	 						(2 Marks)
+
+ Normalized relation						(2 Marks)
+
+Draw an example ERD to demonstrate Unary relationship in ER modeling.											(2 Marks)
+
+Study the relational database schema below and represent it in an ERD using the chen notation. (Include example multiplicies in your ERD).		(4 Marks)
+
+Suppliers (sid, sname, address)
+
+Parts (pid, pname, color)
+
+Catalog (sid, pid, cost)
+
+Given the following relation schema of the STUDENT relation:
+
+STUDENT (StudID, Fname, Lname, Age, School, DeptID)
+
+	Write SQL statements to: -
+
+Show the names of all students under 30 years of age.	 	(2 Marks)
+
+Delete the record of the student called John. 			(2 Marks)
+
+ Use the between keyword to show all students who are within the age bracket of 18 and 30 years. 					(2 Marks)
+
+
+
+Explain the conceptual database design phase in the development process of a database.										(2 Marks)
+
+Use an example diagram to describe the relational data model of the DBMS. (4 Marks)
+
+
+
+
+
+Study the table below:
+
+RegNo
+
+Name
+
+Email
+
+Courses
+
+Grades
+
+100111
+
+Doe
+
+doe@usna.edu
+
+NN204, S1204, IT221
+
+2,3,3
+
+092244
+
+Smith
+
+smith@usna.edu
+
+SM223, EE301
+
+4,4
+
+113221
+
+Black
+
+black@usna.edu
+
+SI204
+
+3
+
+090112
+
+Johnson
+
+johnson@usna.edu
+
+NN204, SI204, IT221
+
+4,2,3
+
+
+
+In what Normal form is this relation? Explain.  				(2 Marks)
+
+Decompose the relation to eliminate redundancy. 			(4 Marks)
+
+Given the following relation schemas:
+
+SALESPERSON (Name, Age, PercentOfQuota, Salary)
+
+ORDERS (Number, CustName, SalespersonName, Amount)
+
+
+
+
+
+
+
+
+
+	Write SQL statements to: -
+
+Create the orders relation. 					(2 Marks)
+
+Show the names of all salespeople who have an order with Kabarak University. 							(2 Marks)
+
+ Show the names and salary of all salespeople who do not have an order with KCB bank, in ascending order of salary.				(2 Marks) 
+
+ Increase the salary of the salesperson called Peter to 100,000. 	(2 Marks) 
+
+
+
+Describe any two types of Integrity Constraint (ICs)				(4 Marks)
+
+Explain the logical database design phase in the development process of a database.										(2 Marks)
+
+Consider the relational database schema below: -
+
+Suppliers (sid, sname, address)
+
+Parts (pid, pname, color)
+
+Catalog (sid, pid, cost)
+
+Write SQL statements to:
+
+Show all parts with the name Bolt and Nuts. 			(2 Marks)
+
+Show the details of the parts and their respective cost supplied by John.	
+
+(2 Marks)
+
+Change the attribute pname of the parts table to p_desc. 		(2 Marks) 
+
+Given the relation below:
+
+CourseNo
+
+CourseName
+
+StudentName
+
+Address
+
+Credits
+
+CIS 200
+
+Information Systems
+
+John Warner
+
+23 Main Street
+
+5
+
+CIS 220
+
+Information Systems
+
+Tim Hoffman
+
+87 River Road
+
+5
+
+CIS 220
+
+Information Systems
+
+Jenny Lin
+
+185 Winder Circle
+
+5
+
+CIS 450
+
+Systems Analysis and Design
+
+Alice Chalmers
+
+5483 Ocean Boulevard
+
+5
+
+CIS 480
+
+Communication Networks
+
+John Warner
+
+23 Main Street
+
+5
+
+CIS 480
+
+Communication Networks
+
+Jenny Lin
+
+185 Winder Circle
+
+5
+
+
+
+In what Normal form is this relation? Explain			(2 Marks)
+
+Decompose the relation to eliminate redundancy.			(6 Marks)
+
+
+
+
+
+Explain any three properties of a normalized relation.			(3 Marks)
+
+List the three types of functional dependency in normalization. 		(3 Marks)
+
+Using a suitable example, describe the following problems of data redundancy.
+
+Update anomalies 								(2 Marks)
+
+Deletion anomalies 							(2 Marks)
+
+Given the relational database schema below:
+
+Suppliers (sid, sname, address)
+
+Parts (pid, pname, color)
+
+Catalog (sid, pid, cost)
+
+Write the SQL statements to:
+
+Record the details of two new suppliers. 				(2 Marks)
+
+Know the total number of parts available.				(2 Marks)
+
+Set the primary key of the table Parts using the ALTER statement.	(2 Marks)
+
+A college runs many classes. Each class may be taught by several teachers, and a teacher may teach several classes. A particular class always uses the same room. Because classes may meet at different times or on different evenings, it is possible for different classes to use the same room. Draw an ERD to represent the above scenario. (Use the Crow-feet notation) 							(4 Marks)
+
+
+
+
+
+
+
+As members of Kabarak University family, we purpose at all times and in all places, to set apart in one’s heart, Jesus as Lord. (1 Peter 3:15) 
+
+	  Kabarak University is ISO 9001:2015 Certified
+
+
+
+Page 5 of 5

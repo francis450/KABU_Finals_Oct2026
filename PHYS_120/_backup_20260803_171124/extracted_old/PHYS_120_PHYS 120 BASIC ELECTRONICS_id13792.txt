@@ -1,0 +1,213 @@
+9
+
+            KABARAK                            UNIVERSITY
+
+UNIVERSITY EXAMINATIONS
+
+MAIN CAMPUS
+
+SECOND SEMESTER, 2024 ACADEMIC YEAR
+
+EXAMINATION FOR THE DEGREE OF BACHELOR OF SCIENCE OF TELECOMMUNICATIONS, BACHELOR OF SCIENCE IN COMMUTER SCIENCE, BACHELOR OF EDUCATION SCIENCE, BACHELOR OF SCIENCE
+
+
+
+PHYS 120: BASIC ELECTRONICS
+
+
+
+STREAM: Y1S2 –REGULAR				TIME: 9:00-11:00AM 
+
+EXAMINATION SESSION: MAY-AUGUST		DATE: 26/08/2024
+
+
+
+INSTRUCTIONS TO CANDIDATES
+
+Answer Question 1 and any other two questions in the answer booklet provided. 
+
+Do not write on your question papers. All rough work should be done in your answer booklet.
+
+Clearly indicate which question you are answering.
+
+Write neatly and legibly.
+
+Edit your work for language and grammar errors.
+
+Follow all the instructions in the answer booklet
+
+You may need the following:
+
+
+
+Boltzmann’s constant k = 1.38x10-23 J/k
+
+Fundamental Charge q = 1.602x10-19 C
+
+
+
+SECTION A:  (COMPULSORY) TOTAL MARKS FOR THIS SECTION IS 30.	
+
+a)	Draw the circuit symbols of the following devices:
+
+PNP									1 Mark
+
+NPN									1 Mark
+
+N-Channel JFET							1 Mark
+
+Explain THREE excitation mechanisms in semiconductors.			3 Marks 
+
+Give reasons for the following:
+
+Silicon is used to convert sunlight to electrify but wood cannot. Explain why?
+
+1 Mark
+
+Semiconductors have negative temperature coefficient of resistance. 	1 Mark
+
+Determine the output voltage for each zener limiting circuit in Figure 1 and Figure 2. 
+
+4 Marks
+
+
+
+b)	The LED segment arrangement numbered A to G and its corresponding circuit are shown in Figure 3. Explain how the following decimal numbers can be displayed:
+
+I.	7								            1 Mark
+
+II.	3.								            1 Mark 
+
+
+
+Figure 3
+
+c)	Aided with a circuit, explain the use of diode in the following applications:
+
+I.	signal detection							3 Marks 
+
+II.	logic gates								3 Marks	
+
+d)	Determine  of a transistor if IE =2.8 mA and IB  =20A.		2 Marks
+
+e)	State the effect of the barrier potential on charge mobility across the PN junction and how it can be overcome.								2 Marks
+
+f)	Determine the average DC current through RLin Figure 4.			3 Marks
+
+
+
+	Figure 4 
+
+g)	A base current of 50 μA is applied to the transistor in Figure 5, and a voltage of 5 V is dropped across RC. Determine the DC of the transistor. 			3 Marks
+
+
+
+	Figure 5
+
+
+
+SECTION B. TOTAL MARKS FOR THIS SECTION IS 40.
+
+ANSWER ANY TWO QUESTIONS FROM THIS SECTION.  EACH QUESTION IN THIS SECTION CARRIES 20 MARKS.
+
+
+
+a)	Name TWO examples in each of the semiconductor classes below:
+
+Oxide semiconductors							2 Marks
+
+Ternary Semiconductors 						2 Marks
+
+b)	Explain the process of formation of barrier potential in a pn junction.	3 Marks
+
+Aided with a diagram, describe the I/V characteristics of a conventional silicon diode.
+
+4  Marks
+
+Determine the RL voltage waveform for each circuit in Figure 6 (a), 1(b) and 1(c).												6 Marks
+
+
+
+		Figure 6(a)				Figure 6(b)			Figure 6(c)
+
+
+
+e)	A silicon PN junction has NA=1020 cm-3 and ND =1017cm-3. 	What is its built in potential at 320K if intrinsic concentration if Ni=1020 cm-3				3 Marks
+
+
+
+a)	Draw pnp transistor and show its potentials (voltages).			3 Marks
+
+b)	Using a sketch of a typical I/V BJT characteristics, mark the following operating regions and state the durable biasing conditions:
+
+Cutoff									2 Marks
+
+Saturation 								2 Marks
+
+Active linear mode. 							2 Marks
+
+Draw simple circuits for the npn BJT circuit showing the appropriate biasing for:-
+
+Common base								2 Marks
+
+Common emitter								2 Marks
+
+For the circuit shown below (Figure 7),  =100, VBE = 0.5 V and VCC = 15 V. 
+
+I.	Find the transistor currents IB, IC and VCE.				4 Marks
+
+II.	Draw the load-line and mark the Q-point				3 Marks
+
+
+
+Figure 7
+
+a)	Name any two acceptor impurity atoms. Explain why they are referred to as “acceptors”												3 Marks
+
+b)	Aided with an illustrative diagram, describe the resulting material when a pure semiconductor is doped using acceptor atoms.				4 Marks
+
+Using a diagram, explain the operation of N channel JFET.			5 Marks
+
+Consider a pn junction at T = 300 K in which IS = 10-14 A. Find the diode current for forward bias vF = +0.70 V and reverse bias vR = -0.70 V. Which of the two currents is smaller and why?								5 Marks
+
+Figure 8 shows a dark activated relay. The 100K pot is used to adjust the sensitivity of device by controlling current flow through the phototransistor. Explain its operation.											3 Marks
+
+
+
+Figure 8
+
+5.   a)	State the advantage of Voltage divider bias over other biasing methods. 	1 Mark
+
+      b)	You are provided with a voltage divider biased BJT circuit (Figure 9).
+
+I.     Draw its equivalent circuit.						2 Marks
+
+Find the equivalent base bias voltage and base bias resistor		4 Marks 
+
+Estimate IC and VCE.							4 Marks							
+
+
+
+
+
+Figure 9
+
+
+
+c)	Figure 10 shows a portion of a radio amplifier circuit. The gain βDc of TR2 transistor in Figure 10 is 90. Assuming the transistor VBE =0,
+
+Calculate Current flowing through R4.				4 Marks
+
+Find VCE.								2 Marks
+
+Draw the load line associated with TR2.				3 Marks
+
+
+
+Figure 10.
+
+		As members of Kabarak University family, we purpose at all times and in all places, to set apart in one’s heart, Jesus as Lord. (1 Peter 3:15) 
+
+		Kabarak University is ISO 9001:2015 Certified
+
+			Page 6 of 6

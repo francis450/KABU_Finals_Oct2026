@@ -1,14 +1,2 @@
-Traceback (most recent call last):
-  File "C:\Users\Francis\AppData\Local\Temp\docx2txt.py", line 16, in <module>
-    f.write(extract(src))
-            ~~~~~~~^^^^^
-  File "C:\Users\Francis\AppData\Local\Temp\docx2txt.py", line 3, in extract
-    with zipfile.ZipFile(path) as z:
-         ~~~~~~~~~~~~~~~^^^^^^
-  File "C:\Users\Francis\AppData\Local\Python\pythoncore-3.14-64\Lib\zipfile\__init__.py", line 1471, in __init__
-    self._RealGetContents()
-    ~~~~~~~~~~~~~~~~~~~~~^^
-  File "C:\Users\Francis\AppData\Local\Python\pythoncore-3.14-64\Lib\zipfile\__init__.py", line 1538, in _RealGetContents
-    raise BadZipFile("File is not a zip file")
-zipfile.BadZipFile: File is not a zip file
-FAIL docx: BIBL 120 NEW TESTAMENT PT - kabarak university.docx
+FAIL docx: BIBL_120_BIBL 120 NEW TESTAMENT PT_id6824.docx
+  File is not a zip file

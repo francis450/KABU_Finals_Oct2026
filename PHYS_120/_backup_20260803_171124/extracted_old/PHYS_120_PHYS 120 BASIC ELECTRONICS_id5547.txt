@@ -1,0 +1,205 @@
+KABARAK 			 UNIVERSITY
+
+UNIVERSITY EXAMINATIONS
+
+MAIN CAMPUS
+
+
+
+SECOND SEMESTER 2020/2021 ACADEMIC YEAR
+
+EXAMINATION FOR THE DEGREE OF BACHELOR OF SCIENCE IN  COMPUTER SCIENCE, BACHELOR OF SCIENCE IN  TELECOMMUNICATIONS, BACHELOR OF SCIENCE IN  EDUCATION, BACHELOR OF SCIENCE (GENERAL) 
+
+
+
+PHYS 120 BASIC ELECTRONICS
+
+
+
+STREAM:	Y1S1							TIME:  
+
+EXAMINATION SESSION: 					DATE: 
+
+INSTRUCTIONS:
+
+Answer Question 1 and any other two
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+QUESTION 1									 (30 MARKS)
+
+Give Four comparisons between FET and BJT.				        [4 Marks]
+
+
+
+Draw symbols of the following devices:
+
+Zener diode							    	         [1Mark]
+
+Rectifier diode								         [1Mark]
+
+LED									          [1Mark]
+
+
+
+For the radio circuit is given  below (Fig.1):
+
+Identify the transistor connection mode used in the amplifying stages      [1Marks]
+
+Explain why several stages of amplification were used.		         [2Marks]
+
+The typical gain βDc of BC 199 transistor is 85. Find for the first stage of amplification:
+
+Current flowing through R2.					        [4 Marks]
+
+VCE of Q1							        [3 Marks]
+
+
+
+
+
+Figure 1
+
+
+
+Explain how the bandgap can be used to distinguish between conductors, semiconductors and insulators.									[6 Marks]
+
+With regard to BJT, explain why:
+
+The collector is normally made larger than the other two regions.	[2 Marks]
+
+It is considered slower in switching than FETs.			[2Marks]
+
+
+
+What is the value of DC of the transistor in Fig. 2?				[3Marks]
+
+
+
+
+
+Figure 2
+
+
+
+QUESTION 2									 (20 MARKS)
+
+Explain the formation of depletion layer in a pn junction.			[4 Marks]
+
+A pn junction has NA=1019 cm-3 and ND =1018cm-3.  If ni = 1020 cm-3 find its built in potential  300 K .								[4 Marks]
+
+In Figure 3, Vin = 10 Volts. 
+
+	Give the name of the circuit.					[1 Marks]
+
+	Explain the operation of the circuit.				[3 Marks]
+
+Find voltage across AB.							[2 Marks]	       
+
+Figure 3
+
+Describe any two methods the following method of fabrication pn junction diode.
+
+Grown junction							[3 Marks]
+
+Alloying 								[3 Marks]
+
+
+
+QUESTION 3									 (20 MARKS)
+
+Give two examples for each of the following:
+
+Donor impurity.							[2 Marks]
+
+Acceptor impurity.								[2Marks]
+
+
+
+Draw typical transistor characteristics of a common emitter mode and Marks the following regions.
+
+Saturation 								[2 Marks]
+
+Cut- off								[2 Marks]
+
+Breakdown									[2Marks]
+
+For the circuit below (Fig 4): 
+
+Determine the Q point values.					[6 Marks]
+
+Draw the loadline and Marks the Q point 				[4 Marks]
+
+
+
+
+
+Figure 4
+
+
+
+QUESTION 4									 (20 MARKS)
+
+Determine the approximate values for each of the following quantities in Figure 5. 
+
+
+
+Figure  5
+
+Iin 									[2 MARKS]
+
+If 									[2 Marks]
+
+Vout 									[2 Marks]
+
+ closed-loop gain							[2 Marks]
+
+Electronics plays key role in modern computers. Identify SIX functions or parts of the computer which require electronic parts. You must state the role of the part/function you identify.                                                                                                           [12 Marks] 
+
+
+
+
+
+
+
+
+
+
+
+QUESTION 5                        							 (20 MARKS)
+
+
+
+Explain the role of all the components in the Figure. 1.2.			[4Marks] 
+
+
+
+Draw a well-biased circuit n-channel JFET and sketch the transfer curve defined 	by IDSS =12 mA and VP= 6 V.																	        [8 Marks]
+
+Derive the collector current of the follwing biasing methods.:
+
+Collector Feedback Bias		    	                                [4 Marks]
+
+Potential divide bias					                    [4 Marks]
+
+
+
+As members of Kabarak University family, we purpose at all times and in all places, to set apart in one’s heart, Jesus as Lord. (1 Peter 3:15) 
+
+Kabarak University is ISO 9001:2015 Certified
+
+	Page 6 of 6

@@ -1,0 +1,342 @@
+KABARAK                             UNIVERSITY
+
+UNIVERSITY EXAMINATIONS
+
+MAIN CAMPUS
+
+
+
+SECOND SEMESTER 2020/2021 ACADEMIC YEAR
+
+
+
+EXAMINATION FOR THE DEGREE OF BACHELOR OF SCIENCE IN COMPUTER SCIENCE AND FORENSICS
+
+
+
+COMP 124/COSF:126: DATABASE MANAGEMENT SYSTEM 1 (DBMS1)
+
+
+
+STREAM:Y1S2				                    TIME: 2:00-4:00PM
+
+
+
+EXAMINATION SESSION: JAN.-APRIL  	          DATE:12/04/2021
+
+INSTRUCTIONS
+
+There are 5 questions in this paper. Answer Question 1 –Compulsory, and Any Other Two Questions.
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+QUESTION 1 (30 MARKS) –COMPULSORY QUESTION
+
+Use an example diagram to represent each of the following concept in ER- modelling. 
+
+Entity 									(2 Marks)
+
+Composite attribute 							(2 Marks)
+
+ Multi-valued attribute 						(2 Marks)
+
+ Derived attribute. 							(2 Marks)
+
+Explain two limitations of the file-based system approach. 			(4 Marks)
+
+Explain the program-data dependency of the file-based system approach.	(2 Marks)
+
+Explain the program-data independency of the database system approach.	(2 Marks)
+
+Explain any four properties of a normalized relation. 				(4 Marks)
+
+Given the following relation schema:
+
+EMPLOYEE (EmpNo, Ename, Job, Hire_date, Salary, Commission, DeptNo)
+
+	Write SQL statements to: -
+
+Create a database called Question1. 					(2 Marks)
+
+ Create the above relation. 						(2 Marks)
+
+ Add a new column called Dependents to the Employee relation. 	(2 Marks)
+
+ Rename the attribute Ename as EmployeeName. 			(2 Marks)
+
+Remove the relation Employee. 					(2 Marks) 
+
+QUESTION 2                                                                                                   (20 MARKS)
+
+Explain what is involved in the conceptual database design phase. 		(2 Marks)
+
+Explain any two types of integrity constraints used to improve the quality of data in databases. 										(4 Marks) 
+
+A university consists of a number of departments. Each department offers several courses. A number of modules make up each course. Students enroll in a particular course and take modules towards the completion of that course. Each module is taught by a lecturer from the appropriate department, and each lecturer tutors a group of students. Draw an ERD to model the above scenario. (Use the crow-foot notation).		(5 Marks)
+
+Consider a Library database, containing the following relation schemas:
+
+BOOK (BookId, Title, PublisherName)
+
+PUBLISHER (Name, Address, Phone)
+
+	Here, PublisherName is also a foreign key. 
+
+	Write SQL statements to: -
+
+Create a database called Library. 					(1 Mark)
+
+Create the above relations. 						(4 Marks)
+
+Show all books published by the publisher McGrawLL.		(2 Marks)
+
+Modify the Book relation in order to set the foreign key.		(2 Marks) 
+
+QUESTION                                                                                                          (20 MARKS)
+
+Using relevant examples, explain the following terminologies in ER-modelling:
+
+Participant 								(2 Marks)
+
+Degree of a relationship 							(2 Marks)
+
+ Entity instance 								(2 Marks)
+
+ Attribute 									(2 Marks)
+
+Consider the following scenario: -
+
+Information about researchers in the database field is to be stored. For each researcher, his/her last  name, first name, email address, and home URL are relevant. Researchers are affiliated with universities and assume a certain position e.g professor, lecturer. Relevant university information to be storedare the name, homepage URI and country. Researchers publish articles (of a given title) in journals. Draw an ERD of the above scenario using the chen notation.									(4 Marks)
+
+Given the following Module relation:  								         Module	
+
+ModuleName
+
+Level
+
+CourseCode
+
+StaffNo
+
+Relational Database Systems
+
+1
+
+CSD
+
+234
+
+Relational Database Design
+
+1
+
+CSD
+
+234
+
+Deductive Databases
+
+3
+
+CSD
+
+345
+
+Object-Oriented Databases
+
+3
+
+CSD
+
+345
+
+Distributed Database Systems
+
+2
+
+CSD
+
+237
+
+Intro to Business
+
+1
+
+BSD
+
+123
+
+Basic Accountancy
+
+1
+
+BSD
+
+145
+
+
+
+Write the SQL statements to:
+
+Add any new module to the Module relation.					(2 Marks)
+
+Show all the modules whose names end with S. 				(2 Marks)
+
+Count the number of modules in each level. 				            (2 Marks)
+
+Remove the module Intro to Business. 					(2 Marks)
+
+
+
+
+QUESTION 4                                                                                                  (20 MARKS)
+
+Explain the following concepts in ER – modelling: -
+
+Existence 									(2 Marks)
+
+Cardinality									(2 Marks)
+
+A hospital patient has a patient history. Each patient has one or more history records (we assume that the initial patient visit is always recorded as an instance of the history). Each patient history record belongs to exactly one patient. Using three example attributes, draw an ERD to represent the above scenario. (Use the UML notation)		(4 Marks)
+
+Given the relational database schema below:
+
+Suppliers (sid: integer, sname: varchar, address: string)
+
+Parts (pid: integer, pname: varchar, color:varchar)
+
+Catalog (sid:integer, pid:integer, cost:real)
+
+Write the SQL statements to:
+
+Create the above relations, taking into consideration the primary keys and the foreign keys. 							                         	(6 Marks)
+
+Show the names of the parts and the names of the suppliers who supplied them, for all the parts of the type bolt.						             (2 Marks)
+
+Compute the number of parts available.					(2 Marks)
+
+Delete all the data inside the Parts relation.  				              (2 Marks)
+
+
+
+QUESTION 5 							    	       (20 MARKS)
+
+Given the relational database schema below –Use the chen notation to draw an ERD of the relation schemas below. 							(4 Marks)
+
+Suppliers (sid: integer, sname: varchar, address: string)
+
+Parts (pid: integer, pname: varchar, color:varchar)
+
+Catalog (sid:integer, pid:integer, cost:real)
+
+Thereafter, write SQL statements to:
+
+Show the parts and their cost supplied by the supplier James. 		(2 Marks)
+
+Show all the suppliers who have supplied the part Nails. 		(2 Marks)
+
+
+
+
+
+
+
+
+
+Given the relation below:
+
+CourseNo
+
+CourseName
+
+StudentName
+
+Address
+
+Credits
+
+CIS 200
+
+Information Systems
+
+John Warner
+
+23 Main Street
+
+5
+
+CIS 220
+
+Information Systems
+
+Tim Hoffman
+
+87 River Road
+
+5
+
+CIS 220
+
+Information Systems
+
+Jenny Lin
+
+185 Winder Circle
+
+5
+
+CIS 450
+
+Systems Analysis and Design
+
+Alice Chalmers
+
+5483 Ocean Boulevard
+
+5
+
+CIS 480
+
+Communication Networks
+
+John Warner
+
+23 Main Street
+
+5
+
+CIS 480
+
+Communication Networks
+
+Jenny Lin
+
+185 Winder Circle
+
+5
+
+
+
+From the table, show evidence of redundant duplication and non-redundant duplication									(3 Marks)
+
+In what Normal form is this relation? Explain				(3 Marks)
+
+Decompose the above relation in order to eliminate redundancy.	              (6 Marks)
+
+		As members of Kabarak University family, we purpose at all times and in all places, to set apart in one’s heart, Jesus as Lord. (1 Peter 3:15) 
+
+		Kabarak University is ISO 9001:2015 Certified
+
+			Page 1 of 6

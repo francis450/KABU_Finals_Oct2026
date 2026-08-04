@@ -1,0 +1,165 @@
+KABARAK [pic]UNIVERSITY
+                           UNIVERSITY EXAMINATIONS
+                                 MAIN CAMPUS
+                     SECOND SEMESTER, 2023 ACADEMIC YEAR
+            EXAMINATION FOR THE DEGREE OF BACHELOR OF SCIENCE OF
+   TELECOMMUNICATIONS, BACHELOR OF SCIENCE IN COMUTER SCIENCE, BACHELOR OF
+                              EDUCATION SCIENCE
+
+
+                         PHYS 120: BASIC ELECTRONICS
+
+
+STREAM: Y1S2                                    TIME: 11:30-1:30PM
+EXAMINATION SESSION: MAY- AUGUST           DATE: 15/08/2023
+VENUE:NEW MEETING FACILITY DOOR 1      COPIES: 30
+
+INSTRUCTIONS TO CANDIDATES
+   1. Answer Question 1 and any other two questions in the answer booklet
+      provided.
+   2. Do not write on your question papers. All rough work should be done in
+      your answer booklet.
+   3. Clearly indicate which question you are answering.
+   4. Write neatly and legibly.
+   5. Edit your work for language and grammar errors.
+   6. Follow all the instructions in the answer booklet
+
+
+
+SECTION A:  (Compulsory) TOTAL MARKS FOR THIS SECTION IS 30.
+
+QUESTION 1                                          (30 MARKS)
+
+a)    Explain the difference between a PNP and an NPN transistor.   1 marks
+   b) Give four advantages of semiconductor devices over their vacuum tube
+      Counterparts                                            4 marks
+c)    Why are metals better conductors of electricity than semiconductors?
+d)    Explain why increase in temperature leads to decrease in conduction
+      in metals but the opposite happens to semiconductor.
+      2 mark
+e)    With reference to semiconductors, explain what an energy gap is     1
+      mark
+f)    Why is a JFET referred to as a unipolar device?               1 mark
+g)    Give arbitrary base and collector I/V characteristics for an npn
+      transistor  in the active region starting with VBE = 0 V.
+                  1 mark
+h)    Draw simple circuits for the npn BJT circuit showing the appropriate
+biasing for:-
+        (i)      Common base                                        2 marks
+        (ii)     Common emitter                               2 marks
+j)    For the circuit shown below (fig 1), ( =100, VBE = 0.5 V and VCC = 15
+      V.
+       (i)  Find the transistor currents IB, IC and IE.             5 marks
+      (ii)  Determine VCB                                2 marks
+      (iii) Draw the load-line and mark the Q-point                 4 marks
+
+
+[pic]
+Fig 1
+
+k)    Explain the formation of the depletion layer in a pn junction 3 marks
+
+SECTION B. TOTAL MARKS FOR THIS SECTION IS 40.
+ANSWER ANY TWO QUESTIONS FROM THIS SECTION.  EACH QUESTION IN THIS SECTION
+CARRIES 20 MARKS.
+
+QUESTION 2                                         (20 MARKS)
+      (a)   Draw a circuit of a full-wave rectifier. Indicate the input and
+           output waveforms.                                        6 marks
+       (b)  Give two advantages of a bridge circuit over the full wave
+      rectifier circuit
+                                                         2 marks
+      (c)   A full-wave rectifier supplies a dc current of 100 mA to a load
+           resistance of R = 20 (. The secondary resistance of the
+           transformer is 1 (. Each diode has a forward resistance of 0.5
+           (. Determine
+            (i)  rms value of the signal voltage across each half of the
+secondary                                                           5 marks
+            (ii) ac power input to the rectifier                    5 marks
+
+      d)    Explain how a BJT can act as a switch              2 marks
+
+
+QUESTION 3                                          (20 MARKS)
+
+a)    With the aid of I/V characteristics of a Si, explain the following
+      terms:
+      i)    Threshold voltage                                 1 marks
+      ii)   Breakdown voltage                                 1 marks
+b)    i)    Describe an experiment for determining the characteristics of a
+      rectifier
+            diode.                                            6 marks
+      ii)   Plot a reverse bias characteristics of the zener diode and and
+           explain how the zener diode breakdown voltage is determined.
+           5 marks
+
+
+
+
+
+
+
+c)    With regard to BJT, explain why:
+   a. The collector is normally made larger than the other two regions.
+                                                   1 mark
+   b. It is considered slower in switching than FETs.
+                                              1 mark
+d)    What is the αDC when IC = 8.23 mA and IE = 8.69 mA?           2 marks
+e)    What is the value of (DC of the transistor in Figure 2?       3 marks
+
+
+      [pic]
+      Figure 2.
+
+
+
+QUESTION 4                                         20 MARKS
+
+
+   a) State the functional differences between the following family of FET
+      devices: Depletion Mode MOSFET and Enhancement Mode MOSFET.   2 marks
+b)    With the aid of a diagram, explain how the Gate voltage controls
+      current flow in a JFET and discuss the different regions of operation
+      of JFET.    5 +5 marks
+
+c)    For Vgs = 0, sketch the Drain current versus VDS curve. Mark and
+      explain the following:
+              i) IDSS                                    2 marks
+             ii) Vp                                      2 mark     s
+d)    The circuit Fig 3 below shows a gate-biased JFET amplifier. Determine
+      the Q - point values for the gate biasing circuit if VGG = -5 V,
+      VGS(off) = -7 V, IDSS = 9 mA, VDD = 5 V, and RD = 500 (.
+            (4 marks)
+                                    [pic]
+Fig 3,
+
+
+QUESTION 5                                         (20 MARKS)
+
+      a)    State the origin of minority charge carriers in
+semiconductors.1 mark
+      b)    Explain any two disadvantages of BJTs over FETs.            4
+      marks
+      c)    Draw the output voltage waveforms for the circuit in figure
+      below
+                                                          2 marks
+      [pic]
+      c)    Define the following quantities with regard to transistors.
+          i. Saturation current                                2 marks
+         ii. Cut- off voltage                                  2 marks
+      d)    Assume VCE (sat) = 0 V for Figure below.
+   i. Determine IC(sat) for the transistor                     3 marks
+  ii. What is the value of IB necessary to produce saturation?      3 marks
+
+
+ iii. What minimum value of VIN is necessary for saturation?   3 marks
+           [pic]
+
+-----------------------
+200 k(
+
+2 V
+
+6k(
+
+Vcc

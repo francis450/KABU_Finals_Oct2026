@@ -1,0 +1,136 @@
+KABARAK  [pic] UNIVERSITY
+                           UNIVERSITY EXAMINATIONS
+                                 MAIN CAMPUS
+                     FIRST SEMESTER, 2024 ACADEMIC YEAR
+             EXAMINATION FOR THE DEGREE OF BACHELOR OF EDUCATION
+                                   SCIENCE
+
+                         PHYS 120: BASIC ELECTRONICS
+
+STREAM:     Y1/S2       - PART - TIME                    TIME: 9:00-11:00AM
+EXAMINATION SESSION: JAN.-APRIL                DATE: 11/04/2024
+
+INSTRUCTIONS TO CANDIDATES
+   1. Answer Question ONE and any other TWO questions. 
+            Do not write on your question papers. All rough work should be
+done   in your answer
+             booklet.
+   2. Clearly indicate which question you are answering.
+   3. Write neatly and legibly.
+   4. Edit your work for language and grammar errors.
+   5. Follow all the instructions in the answer booklet.
+
+
+
+
+
+
+
+
+
+
+
+
+SECTION A:  (Compulsory) TOTAL MARKS FOR THIS SECTION IS 30.
+
+QUESTION ONE
+       a) What is the average value of the half-wave rectified voltage in
+          Figure 1?
+
+                                                                  (3 Marks)
+
+
+
+
+
+       b) Explain how LED works
+                                   (5 Marks)
+
+       c) Suppose, for the circuit below, we want the following biasing
+          condition: IC = 10 mA and
+   VCE = 5 V. Find RB and RL. (use β=90, VBE = 0.6V)            (6 Marks)
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+   d) Determine the dc current gain  DC and the emitter current IE for a
+      transistor where IB =50 mA and IC = 3.65 mA.
+                                                           (5 Marks)
+   e) Starting with a 2D crystal structure of pure silicon material,
+      illustrate how a p-type
+      Semi conductor  is formed.          (5 Marks)
+   f) Draw a circuit of a half wave rectifier and explain its operation
+                          (6 Marks)
+
+
+SECTION B. TOTAL MARKS FOR THIS SECTION IS 40.
+ANSWER ANY TWO QUESTIONS FROM THIS SECTION.  EACH QUESTION IN THIS SECTION
+CARRIES 20 MARKS.
+
+QUESTION TWO
+       a) Using a typical I/V transistor characteristics connected in
+          common emitter mode, explain the following regions:
+             i) Cutoff
+            ii) Saturation
+           iii) Active linear
+            iv) Breakdown
+                                                (12 Marks)
+       b) Explain the difference between PNP and NPN transistor
+                        (4 Marks)
+       c) Distinguish between the following
+                                      (4 Marks)
+              i) Intrinsic and extrinsic semiconductor
+             ii) Adiode and a transistor
+
+
+
+
+
+
+
+
+
+QUESTION THREE
+
+   a) Determine IB, IC, IE, VBE, VCE, and VCB in the circuit of Figure. The
+      transistor has a  DC = 150.
+      (10 Marks)
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+Explain the conditions under which a transistor is used as a switch
+Explain three basic ways of increasing current flow in a semiconductor
+(4 Marks)
+(6 Marks)
+
+QUESTION FOUR
+Discuss the ten applications of semiconductor in our daily life (20 Marks)
+
+QUESTION FIVE
+   a) Describe an experiment for determining transistor characteristics
+            (11 marks)
+   b)  With specific examples, explain any THREE applications of
+      semiconductor diodes
+            (9 Marks)

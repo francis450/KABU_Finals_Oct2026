@@ -1,0 +1,202 @@
+KABARAK UNIVERSITY
+
+UNIVERSITY EXAMINATIONS
+
+MAIN CAMPUS
+
+SECOND SEMESTER 2020/2021 ACADEMIC YEAR
+
+EXAMINATION FOR THE DEGREE OF BACHELOR OF EDUCATION
+
+SCIENCE, BACHELOR OF SCIENCE IN COMPUTER SCIENCE, 
+
+BACHELOR OF SCIENCE IN TELCOMMUNICATIONS, BACHELOR OF SCIENCE
+
+
+
+PHYS 120 BASIC  ELECTRONICS
+
+
+
+STREAM:	Y1/S2	 - REGULAR				TIME: 9:00-11:00AM
+
+EXAMINATION SESSION: MAY - AUGUST 		DATE: 18/08/2021
+
+
+
+INSTRUCTIONS TO CANDIDATES
+
+Answer Question 1 and any other two questions in the answer booklet provided. 
+
+Do not write on your question papers. All rough work should be done in your answer booklet.
+
+Clearly indicate which question you are answering.
+
+Write neatly and legibly.
+
+Edit your work for language and grammar errors.
+
+Follow all the instructions in the answer booklet
+
+
+
+
+
+
+List of constants
+
+Fundamental Charge q = 1.602 x 10-19C
+
+SECTION A:  (COMPULSORY) TOTAL MARKS FOR THIS SECTION IS 30.	
+
+1.  (a)	Draw the circuit symbols of the following devices:
+
+nnp transistor								1 mark
+
+npn transistor								1 mark
+
+LED									1 mark
+
+Explain how conduction takes place in intrinsic semiconductor.		2 marks	
+
+State why in a perfect semiconductor, ni = p.					2 marks
+
+Explain why Semiconductors have negative temperature coefficient of resistance.	
+
+2 marks
+
+An n-type Silicon bar 0.1 cm long and 100 μm2 in cross-sectional area has a majority carrier concentration of 5× 1018 /cm3 and the carrier mobility is 0.132 m /V-s at  300 k. If the charge of an electron is 1.6 ×10-19 C, then find the resistance of the bar.	4 marks
+
+Figure 1 below shows a dark activated relay. The 100K pot is used to adjust the sensitivity of device by controlling current flow through the phototransistor. Explain its operation.									4 marks
+
+ 
+
+Figure 1 dark activated relay
+
+
+
+ For the figure 2 below, 
+
+Give the name of the circuit						1 mark
+
+Explain the circuit operation.						4 marks
+
+Calculate the output current.						3 marks	
+
+
+
+Figure 2
+
+From the collector characteristic curves and the dc load line in Figure 3 below, determine the following:
+
+Collector saturation current						1 mark
+
+VCE at cutoff								1 mark
+
+Approximate Q-point values of IB, IC, and VCE			3 marks
+
+
+
+Figure 3: collector characteristic curves
+
+
+
+SECTION B. TOTAL MARKS FOR THIS SECTION IS 40.
+
+ANSWER ANY TWO QUESTIONS FROM THIS SECTION.  EACH QUESTION IN THIS SECTION CARRIES 20 MARKS.
+
+2.  (a) 	Name the conduction mechanisms in a semiconductor.			2 marks
+
+Derive the expression of conductivity for an intrinsic semiconductor.	6 marks
+
+(c) 	Rewrite the expression derived in 2(b) for:
+
+P type semiconductor							2 marks
+
+N type semiconductor							2 marks
+
+(d)	Calculate the values of conductivity and resistivity of intrinsic silicon semiconductor with hole mobility μp = 0.055 m2/Vs and μp = 0.145 m2/Vs. Assume that the number of free electrons in the intrinsic semiconductor to be 1.5625 x 1016 /m3.		4 marks
+
+    (e)	Describe the doping of a pure semiconductor to achieve p-type.		4 marks			 
+
+3.  (a) 	Explain two types of reverse breakdown mechanisms which can occur in a p-n junction diode.  										6 marks
+
+Draw VI characteristics of Zener diode and explain how a Zener regulates voltage.											6 marks.
+
+For the circuit (Figure 4) below:
+
+Explain operation							2 marks
+
+Compute 
+
+Output voltage							2 marks
+
+Voltage across Rs						2 marks
+
+Load current							2 marks
+
+									
+
+
+
+Figure 4
+
+4.  (a)	With the aid of suitable diagram(s), explain the working principle of:
+
+i.	clamper circuit						4 marks
+
+ii. 	LED								4 marks	
+
+     (b)	Explain why is it necessary to use a voltage regulator circuit in power supply
+
+     (c)	Determine the diode current at 20°C for a silicon diode with Is =0.1 A at a 		reverse-bias potential of 10 V. Take: Fundamental charge q = 1.6x10-19 C; 	Boltzmann’s 
+
+	constant KB = 1.38 x 10-23 J/K.						3 marks
+
+     (d) 	Determine  of atransistor if IE = 2.8 mA and IB  =20A.			3 marks
+
+     (e)	Decribe any two methods of fabricating a pn junction			6 marks.	
+
+(a)	State the biasing conditions to be imposed to a BJT to operate in: 
+
+Cutoff								2 marks
+
+Saturation 							2 marks
+
+Active linear mode. 						2 marks
+
+(b)	For the circuit (Figure 5) below, 
+
+Draw the equivalent circuit.					2 marks
+
+Calculate 
+
+Equivalent base bias voltage			2 marks
+
+Equivalent base resistor				2 marks
+
+
+
+
+
+Figure 5
+
+Draw the loadline and mark the Q point for the circuit below (Figure 6) .		8 Marks
+
+
+
+
+
+Figure 6
+
+
+
+
+
+
+
+		As members of Kabarak University family, we purpose at all times and in all places, to set apart in one’s heart, Jesus as Lord. (1 Peter 3:15) 
+
+		Kabarak University is ISO 9001:2015 Certified
+
+			Page 1 of 5

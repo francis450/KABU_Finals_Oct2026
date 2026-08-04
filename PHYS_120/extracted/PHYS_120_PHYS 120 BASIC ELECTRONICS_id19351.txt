@@ -1,0 +1,173 @@
+KABARAK
+  UNIVERSITY
+                   UNIVERSITY EXAMINATIONS
+                                   MAIN CAMPUS
+                     FIRST SEMESTER, 2026 ACADEMIC YEAR
+            EXAMINATION FOR THE DEGREE OF BACHELOR OF SCIENCE IN
+    TELECOMMUNICATIONS, BACHELOR OF SCIENCE IN COMPUTER SCIENCE, BACHELOR
+                            OF EDUCATION SCIENCE
+
+
+                         PHYS 120: BASIC ELECTRONICS
+
+
+STREAM: Y1S2                                 TIME: 2:00-4:00 PM
+EXAMINATION SESSION: JAN.-APRIL         DATE: 14/04/2026
+
+INSTRUCTIONS TO CANDIDATES
+   1. Answer Question 1 and any other two questions in the answer booklet
+      provided.
+   2. Do not write on your question papers. All rough work should be done in
+      your answer booklet.
+   3. Clearly indicate which question you are answering.
+   4. Write neatly and legibly.
+   5. Follow all the instructions in the answer booklet
+
+
+
+
+
+
+
+SECTION A:  (Compulsory) TOTAL MARKS FOR THIS SECTION IS 30.
+QUESTION ONE:
+   a) Define an intrinsic semiconductor and explain the role of doping in
+      creating extrinsic materials.
+          (2 Marks)
+   b) Give four advantages of semiconductor devices over their vacuum tube
+      counterparts.                                                   (4
+      Marks)
+   c) Explain why an increase in temperature leads to decreased conduction
+      in metals but increased conduction in semiconductors.
+          (2 Marks)
+   d) Define the energy gap (Eg) in the context of band theory.
+           (1 Mark)
+   e) Why is a JFET referred to as a unipolar device?
+      (1 Mark)
+   f) Draw the circuit symbols for an NPN and PNP, labeling all terminals.
+      (4 Marks)
+   g) What is the value of (DC of the transistor in Figure 1?
+           (3 Marks)
+
+
+      [pic]
+      Figure 1.
+   h) Briefly describe the formation of the depletion layer in a PN
+      junction.   (3 Marks)
+   i) Sketch the input and output waveforms for a half-wave rectifier.
+         (2 Marks)
+   j) Classify transistors by use of a family tree.
+         (3 Marks)
+
+
+
+
+
+
+
+   k) For the circuit shown below (fig 2), find VCE if ( =100, VBE = 0.5 V
+      and VCC = 15 V.
+      (5 Marks)
+[pic]
+                                        Figure 2.
+SECTION B: TOTAL MARKS FOR THIS SECTION IS 40.
+ANSWER ANY TWO QUESTIONS FROM THIS SECTION.  EACH QUESTION IN THIS SECTION
+CARRIES 20 MARKS.
+QUESTION TWO:
+   a) State FOUR methods of fabricating PN junctions.                    (4
+      Marks)
+   b) Draw the circuit diagram of a Bridge Full-Wave Rectifier and explain
+      its operation.                                                 (6
+      Marks)
+   c) Given for a center-tapped full-wave rectifier, ac input Vin =
+      340sin(20ωt +15z) and transformer ratio is 1:1, find the DC power
+      output if the load RL = 50 Ω and the diode forward resistance is 0.5
+      Ω,.                          (6 Marks)
+   d) Explain TWO advantages of a bridge circuit over a center-tapped full-
+      wave rectifier.
+                                                   (4 Marks)
+
+
+
+
+
+
+
+
+
+QUESTION THREE:
+a) With the aid of I-V characteristics, explain Threshold voltage and
+   Breakdown voltage for a Silicon diode.
+                   (4 Marks)
+b) Describe an experiment to determine the characteristics of a rectifier
+   diode.(6 Marks)
+c) Why is the collector region of a BJT normally made larger than the base
+   and emitter regions?
+                    (2 Marks)
+d) Calculate αDC if IC = 10.5 mA and IB = 100μA.
+        (2 Marks)
+e) For the circuit shown Figure 3, ( =150, VBE = 0.5 V and VCC = 15 V. D
+   its load-line and mark the Q-point
+            (6 Marks)
+
+
+      [pic]
+   Figure 3
+
+
+   QUESTION FOUR:
+   a) List FOUR diode applications.                                 (4
+      Marks)
+   b) Name TWO examples of Oxide semiconductors and two examples of Ternary
+      semiconductors.                                         (4 Marks)
+   c) Name any TWO acceptor impurity atoms. State why they are referred to
+      as “acceptors”.                                               (3
+      Marks)
+   d) Aided with an illustrative diagram, describe the resulting material
+      when a pure semiconductor is doped using acceptor atoms.
+        (4 Marks)
+
+
+
+
+
+
+
+
+
+
+
+
+   e) Consider a pn junction at T = 300 K in which IS = 10-14 A. Find the
+      diode current for forward bias vF = +0.70 V and reverse bias vR =
+      -0.70 V. Which of the TWO currents is smaller and why?
+                        (5 Marks)
+
+QUESTION FIVE:
+   a) Draw circuit symbols of N-Channel JFET and describe its physical
+      structure.                                                          (3
+      Marks)
+   b) Explain TWO disadvantages of BJTs when compared to FETs.       (4
+      Marks)
+   c) Define biasing as it applies to semiconductors.
+      (1 Mark)
+   d) Name ANY TWO transistor biasing methods.                       (2
+      Marks)
+   e) You are provided with a voltage divider biased BJT circuit (Figure 4).
+      Draw its equivalent circuit and obtain the following:
+           i. Draw its equivalent circuit.
+              (2 Marks)
+          ii. Find the equivalent base bias voltage and base bias resistance
+                 (4 Marks)
+         iii. Estimate IC and VCE.
+              (4 Marks)
+     [pic]
+     Figure 4
+-----------------------
+200 k(
+
+2 V
+
+6k(
+
+Vcc

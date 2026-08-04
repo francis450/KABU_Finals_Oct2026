@@ -1,0 +1,200 @@
+KABARAK                          UNIVERSITY
+                           UNIVERSITY EXAMINATIONS
+                                 MAIN CAMPUS
+                     FIRST SEMESTER, 2023 ACADEMIC YEAR
+            EXAMINATION FOR THE DEGREE OF BACHELOR OF SCIENCE IN
+    TELECOMMUNICATIONS, BACHELOR OF SCIENCE IN COMPUTER SCIENCE, BACHELOR
+                            OF EDUCATION SCIENCE
+
+
+                         PHYS 120: BASIC ELECTRONICS
+
+
+STREAM: Y1S2                                         TIME: 11:30 -
+1:30PM
+EXAMINATION SESSION: JAN. - APRIL            DATE: 14/04/2023
+
+INSTRUCTIONS TO CANDIDATES
+   1. Answer Question 1 and any other two questions in the answer booklet
+      provided.
+   2. Do not write on your question papers. All rough work should be done in
+      your answer booklet.
+   3. Clearly indicate which question you are answering.
+   4. Write neatly and legibly.
+   5. Edit your work for language and grammar errors.
+   6. Follow all the instructions in the answer booklet
+
+
+
+
+SECTION A:  (Compulsory) TOTAL MARKS FOR THIS SECTION IS 30.
+
+
+QUESTION 1                                          (30 MARKS)
+
+a)    Draw the circuit symbols PNP and an NPN transistor.
+   2 marks
+1. a) Define Band Gap.                                        1 mark
+
+   b) In Figure 1, band gap diarams for diferent categories of materials are
+      shown.  Indicate the type of category each one represents.
+                       3 marks
+[pic]
+Figure 1
+
+   c) Describe the structure of semicoductors and state how they can be
+      converted to P-type.                                                3
+      marks
+   d) Determine [pic] of a transistor if IE =2.8 mA and IB  =20(A.        2
+      marks
+   e) Figure 2 is a voltage regulator.
+   i) Which element dictates the maximum level of source voltage?   1 mark
+
+
+  ii) Assume the input is 30 volts DC. Estimate the output.         2 marks
+ iii) Explain the operation of the circuit below (Figure 3.         3 marks
+      [pic]
+   Figure 3
+f)    Why is a JFET referred to as a unipolar device?               1 mark
+g)    Give arbitrary base and collector I/V characteristics for an npn
+      transistor  in the active region starting with VBE = 0 V.
+                  2 marks
+h)    Draw simple circuits for the npn BJT circuit showing the appropriate
+biasing for:-
+        (i)      Common base                                        1 mark
+        (ii)     Common emitter                               1 mark
+j)    For the circuit shown below (fig 1), ( =100, VBE = 0.5 V and VCC = 15
+      V. Find the transistor currents IB, IC, VCE                         6
+      marks
+
+
+[pic]
+Fig 1
+
+k)    The input to a full wave rectifier is Vs=34 sin (100πt and serves a
+      load of 10((. Find the current through the load.
+             2 marks
+
+
+
+
+
+
+
+
+SECTION B. TOTAL MARKS FOR THIS SECTION IS 40.
+ANSWER ANY TWO QUESTIONS FROM THIS SECTION.  EACH QUESTION IN THIS SECTION
+CARRIES 20 MARKS.
+
+QUESTION 2                                         (20 MARKS)
+(a)   Draw a circuit of a full-wave rectifier. Indicate the input and
+output waveforms.                                        4 marks
+ (b)  Give two advantages of a bridge circuit over the full wave rectifier
+circuit
+                                                         2 marks
+(c) Give two examples for each of the following:
+i) Donor impurity.                                       2 marks
+ii) Acceptor impurity.                             2 marks
+ (d) Draw a circuit you used in the lab to determine the Diode
+characteristics.
+                                                        2. marks
+ (e) Consider a pn junction at T = 300 K in which IS = 10-14 A. Find the
+diode current for forward bias vF = +0.70 V and reverse bias vR = -0.70 V.
+Which of the two currents is smaller and why?
+4 marks
+(f) Explain ANY TWO mechanisms which can excite electrons in
+semiconductors.                                                           4
+marks
+
+QUESTION 3                                         (20 MARKS)
+
+a)    With the aid of I/V characteristics of a Si, explain the following
+      terms:
+      i)    Threshold voltage                                 2 marks
+      ii)   Breakdown voltage                                 2 marks
+b)    i)    Describe an experiment for determining the characteristics of a
+      rectifier
+            diode.                                            6 marks
+      ii)   Plot a reverse bias characteristics of the zener diode and and
+           explain how the zener diode breakdown voltage can be determined.
+           5 marks
+
+c)    With regard to BJT, explain why:
+   a. The collector is normally made larger than the other two regions.
+                                                   1 mark
+
+
+   b. It is considered slower in switching than FETs.          1 mark
+
+e)    What is the value of (DC of the transistor in Figure 2?       3 marks
+
+
+      [pic]
+      Figure 2.
+
+
+3.  a)      Explain the formation of depletion layer in semiconductors.
+3 marks
+
+  b)  Calculate the built-in potential barrier of a pnjunction.Consider a
+      silicon pn junction at T = 300 K, doped Na = 1016 cm-3 in the p-
+      region, Nd = 1017 cm-3 in the n-region and ni = 1.5 x 1010 cm-3.
+                       4 marks
+
+
+   c) A Fixed Bias circuit is presented in Figure 5.
+      i. Show that the bias method is unstable.                     3 marks
+
+
+     ii. Draw its load line and mark the Q-point. (Take VBE=0.7 V). 6 marks
+
+
+      [pic]
+      Figure 5
+
+
+Aided with a circuit diagram explain the operation of a voltage trippler. 4
+marks
+
+
+QUESTION 5                                          (20 MARKS)
+
+4.    a)  State the origin of minority charge carriers in semiconductors.
+                                                        1 mark
+      b)    State any two advantages of FETs over BJTs.        2 marks
+      c)    A square wave is fed to the circuit below. Draw the output
+      waveform.
+                                                          2 marks
+      [pic]
+a)    i)    Draw an npn transistor and indicate VCE and VBE.
+      2 marks
+
+            ii)  State how the transistor will behave if:
+                        I. VCE = 0 Volts                            1 mark
+                       II. VCE = VCC                          1 mark
+      b)    From the collector characteristic curves and the dc load line in
+        Figure below, determine the following:
+   I. Collector saturation current                 1 mark
+  II. VCE at cutoff                                1 mark
+
+
+
+
+ III. Approximate Q-point values of IB, IC, and VCE            3 marks
+        [pic]
+c)    State three useful operating regimes of a BJT and give the required
+      biasing conditions.                                      6 marks
+-----------------------
+200 k(
+
+2[pic][?]0Hƒ¨¬ÛÜ                  %     2    :     ;     õàõÔÃ±Ÿ?Ÿ?ŸŸq`O>
+hq½h.I¹5?B*[pic]CJaJph hq½hI›5?B*[pic]CJaJph
+hq½h–>Ò5?B*[pic]CJaJphhDm?h–>Ò5?>*[pic]CJaJ
+hDm?h–>Ò5?B*[pic]CJaJphhõEh5?>*[pic]B*[pic]CJaJph#hDm?h–>Ò5?>*[pic]B*[pic]CJ
+aJph#hDm?h.I¹5?>*[pic]B*[pic]CJaJph
+hDm?h.I¹5?B*[pic]CJaJphhDm?h.I¹5?CJaJ(jhDm?h.I¹CJU[pic]aJmHnHu[pic]hDm?h.I¹
+V
+
+6k(
+
+Vcc

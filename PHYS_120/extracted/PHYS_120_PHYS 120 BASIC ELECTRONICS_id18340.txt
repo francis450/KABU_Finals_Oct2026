@@ -1,0 +1,339 @@
+KABARAK UNIVERSITY
+
+UNIVERSITY EXAMINATIONS
+
+MAIN CAMPUS
+
+THIRD SEMESTER, 2025 ACADEMIC YEAR
+
+EXAMINATION FOR THE DEGREE OF BACHELOR OF SCIENCE IN TELECOMMUNICATIONS, BACHELOR OF EDUCATION SCIENCE, BACHELOR OF SCIENCE IN TELECOMMUNICATIONS, BACHELOR OF SCIENCE IN COMPUTER SCIENCE
+
+
+
+PHYS 120: BASIC ELECTRONICS
+
+
+
+STREAM: Y1S1/Y1S2	  REGULAR                             TIME: 9:00-11:00 AM
+
+EXAMINATION SESSION: SEPT.-DEC.			DATE: 03/12/2025
+
+
+
+INSTRUCTIONS TO CANDIDATES
+
+Answer Question 1 and any other two questions in the answer booklet provided. 
+
+Do not write on your question papers. All rough work should be done in your answer booklet.
+
+Clearly indicate which question you are answering.
+
+Write neatly and legibly.
+
+Follow all the instructions in the answer booklet
+
+You may find the following constants useful:
+
+Boltzmann constant kB = 1.38×10−23 joules per kelvin.
+
+Elementary charge q = 1.602×10−19 C. 
+
+Room Temperature = 300 Kelvin
+
+
+
+
+
+
+
+
+
+
+
+		SECTION A: (Compulsory) TOTAL MARKS FOR THIS SECTION IS 30.
+
+		QUESTION ONE:
+
+		Define the following terms as used in semiconductor physics:
+
+		i.    Conduction band
+ii.   Bandgap
+iii.  Hole										[3 Marks]
+
+
+			b)	With the aid of a clearly labelled diagram, explain the formation of a p–n junction and describe what happens at the junction under Forward bias and Reverse bias.	[5 Marks]
+
+
+			c)	A half-wave rectifier uses a semiconductor diode to supply power to a 1 kΩ load from a 15 V (r.m.s) transformer secondary. Assuming an ideal diode:
+ i.    Determine the d.c. output voltage. 					[2 Marks]
+
+				ii.   Sketch and label the input and output waveforms. 			            [2 Marks]
+
+
+			d)	Briefly describe the grown junction method of manufacturing technique diodes.
+
+															[2 Marks] 
+
+			e)	Draw and explain the output characteristics of an n-channel JFET. Indicate clearly the regions of operation.								[3 Marks]
+
+			f) State two advantages of MOSFETs over BJTs in electronic circuits.		[2 Marks]
+
+		
+
+			g)	In Figure 1, band gap diarams for diferent categories of materials are shown.  Indicate the type of category each one represents.						[3 Marks]
+
+		
+
+		
+
+		
+
+		
+
+		
+
+		
+
+		
+
+		
+
+		
+
+		
+
+		
+
+		Figure 1
+
+		
+
+		Describe the structure of semicoductors mention how they can be converted to P-type.												[3 Marks]
+
+		Determine  of a transistor if IE =2.8 mA and IB  =20μA.			[2 Marks]
+
+		 
+
+			j)	For Figure 2,
+
+		i)	Give the name of the circuit						[1 Mark]
+
+		ii)	Determine the voltages in each capacitor.				[2 Marks]
+
+		 
+
+		
+
+		Figure 2
+
+		
+
+		
+
+		
+
+		
+
+		
+
+		SECTION B. TOTAL MARKS FOR THIS SECTION IS 40.
+
+		ANSWER ANY TWO QUESTIONS FROM THIS SECTION.  EACH QUESTION IN THIS SECTION CARRIES 20 MARKS.
+
+		QUESTION TWO:
+
+		
+
+		    a)	Give TWO examples for each of the following:
+
+		Donor impurity.							[2 Marks]
+
+		Acceptor impurity.							[2 Marks]
+
+		
+
+		     b)	Draw a circuit you used in the lab to determine the Diode characteristics.	[2 Marks]
+
+		
+
+		Sketch the typical forward and reverse current –voltage characteristics of a diode. 
+
+															[2 Marks]
+
+		d)	Consider a pn junction at T = 400 K in which IS = 10-14 A. Find the diode current for forward bias vF = +0.70 V and reverse bias vR = -0.70 V. Which of the two currents is smaller and why?								[5 Marks]
+
+		
+
+		Draw the load line and locate the Q point for Figure 3. Assuming VBE = 0.6V.	
+
+		[7 Marks]
+
+		
+
+		Figure 3
+
+		
+
+		
+
+		
+
+		
+
+		
+
+		
+
+		QUESTION THREE:
+
+     a)	Study Figure 4 and answer the questions that follow: 
+
+
+
+	Figure 4
+
+Give the name of the circuit.						       [1 Mark]
+
+Upon connection to and oscilloscope the output was found to be as shown in Figure 2. Explain the likely cause.						     [2 Marks]
+
+
+
+
+
+		
+
+		b)	Calculate the built-in potential barrier of a pn junction.Consider a silicon pn junction at T = 300 K, doped Na = 1016 cm-3 in the p-region, Nd = 1017 cm-3 in the n-region and ni = 1.5 x 1010 cm-3.									      [4 Marks]
+
+			
+
+		A Fixed Bias circuit is presented in Figure 5.
+
+			Show that the bias method is unstable.					      [5 Marks]
+
+			Draw its load line and mark the Q-point. (Take VBE=0.7 V).		      [8 Marks]
+
+			
+
+			
+
+			
+
+			
+
+			
+
+			
+
+				
+
+		
+
+		Figure 5
+
+		
+
+		QUESTION FOUR:
+
+			a)	Name charge carriers in semiconductors.					[2 Marks]
+
+			b)	Explain THREE excitation mechanisms in semiconductors.			[6 Marks]
+
+				c)	For the materials listed in Table 1, which ones are likely to undergoes excitation if an incident photon of wavelength 400 nm is used? Take: Plank constant h=6.62x10-34Js, 1eV = 1.602x10-19 C.	 
+
+								[5 Marks]
+
+					Table 1
+
+
+         Material
+
+Bandgap (E_G) (Ev)
+
+Silicon (Si)
+
+1.12
+
+Gallium Phosphide (GaP)
+
+2.26
+
+Gallium Nitride (GaN)
+
+3.40
+
+			
+
+
+		  d)	Figure 6 is a circuit for lighting an LED.			
+
+				i)		Explain the circuit operation.						[3 Marks]
+
+		 		ii)	Compute the maximum current through the LED. Assume the transistor has VBE =0.6V and gain = 90.							[4 Marks]
+
+		
+
+		
+
+		
+
+		
+
+		
+
+		Figure 6
+
+		
+
+		QUESTION FIVE:
+
+     a)	Draw symbols of the following devices:
+
+Zener diode									[1 Mark]
+
+Rectifier diode									[1 Mark]
+
+LED										[1 Mark]
+
+		
+
+			b)	Using a sketch of a typical I/V BJT characteristics, mark the following operating regions 
+
+Cutoff									[3 Marks]
+
+Saturation 									[2 Marks]
+
+Active linear mode. 							[2 Marks]
+
+
+
+Draw simple circuits for the npn BJT circuit showing the appropriate biasing for:-
+
+   i) 	Common base								[2 Marks]
+
+	ii)	Common emitter							[2 Marks]
+
+		
+
+		
+
+		
+
+		
+
+		
+
+		
+
+		
+
+		Draw a well-biased circuit of an n-channel JFET and sketch the transfer curve defined by IDSS =12 mA and VP= 6 V.							[6 Marks]
+
+		
+
+		
+
+		As members of Kabarak University family, we purpose at all times and in all places, to set apart in one’s heart, Jesus as Lord. (1 Peter 3:15) 
+
+		Kabarak University is ISO 9001:2015 Certified
+
+			Page 8 of 8

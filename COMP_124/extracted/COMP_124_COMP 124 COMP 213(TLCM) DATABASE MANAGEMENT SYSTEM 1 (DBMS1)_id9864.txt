@@ -1,0 +1,306 @@
+KABARAK                         UNIVERSITY
+
+UNIVERSITY EXAMINATIONS
+
+MAIN CAMPUS
+
+SECOND SEMESTER, 2022 ACADEMIC YEAR
+
+EXAMINATION FOR THE DEGREE OF BACHELOR OF SCIENCE IN COMPUTER SCIENCE; BACHELOR OF SCIENCE IN TELECOMMUNICATION; BACHELOR OF SCIENCE IN COMPUTER SECURITY AND FORENCIS.
+
+
+
+COMP124/COMP213(TLCM): DATABASE MANAGEMENT SYSTEM 1 (DBMS1)
+
+STREAM:	[Y1S2] REGULAR			      TIME: 11:30-1:30PM
+
+EXAMINATION SESSION: MAY-AUGUST            DATE: 1/08/2022
+
+INSTRUCTIONS TO CANDIDATES
+
+Answer Question 1 and any other two questions in the answer booklet provided. 
+
+Do not write on your question papers. All rough work should be done in your answer booklet.
+
+Clearly indicate which question you are answering.
+
+Write neatly and legibly.
+
+Follow all the instructions in the answer booklet
+
+
+
+
+SECTION A: (Compulsory) TOTAL MARKS FOR THIS SECTION IS 30.
+
+
+
+Consider the following scenario: -
+
+Alice has a large DVD movie collection. Her friends like to borrow her DVD's, and she needs a way to keep track of who has what. She maintains a list of friends, identified by unique FID's (friend identifiers) and a list of DVD's, identified by DVDID's (DVD identifiers). With each friend is the name and the all-important telephone numbers which she can call to get the DVD back. With each DVD is the star actor name and title. Whenever a friend borrows a DVD, Alice will enter that fact into her database along with the date borrowed. Whenever the DVD gets returned, that fact, too, gets noted along with the date returned. Alice wants to keep a complete history of her friends' borrowing habits so that she can ask favors of the heavy borrowers (or perhaps refuse to make further loans to those who habitually don't return them quickly). 
+
+												
+
+		Below is an E-R diagram for a database to help Alice out. 
+
+		
+
+		
+
+		
+
+		Provide appropriate names for the following					
+
+Entity E1: 								(3 Marks)           
+
+Key K1: _____________________                 
+
+Attribute A1: _________________                
+
+Attribute A2: _________________		
+
+Entity E2: 								(3 Marks)               
+
+ Key K2: _____________________               
+
+Attribute A5: __________________               
+
+Multi-value Attribute A6: ________
+
+ Mention the notation used in the ER diagram above. 		(2 Marks)
+
+Write the relation schemas for E1 and E2. 				(4 Marks)
+
+
+
+
+
+
+
+What are the properties of a normalized relation? Give two points. 		(2 Marks)
+
+Given the following relation schema of the Salesperson relation:
+
+EMPLOYEE (EmpID, Fname, Lname, Age, Position, DeptID)
+
+	Write SQL statements to: -
+
+Create the EMPLOYEE relation. 					(2 Marks)
+
+ Rename the attribute Fname as FirstName. 				(2 Marks)
+
+Remove the table EMPLOYEE. 					(2 Marks)
+
+A college runs many classes. Each class may be taught by several teachers, and a teacher may teach several classes. A particular class always uses the same room. Because classes may meet at different times or on different evenings, it is possible for different classes to use the same room. Draw an ERD to represent the above scenario. (Use the Crow-feet notation) 										(5 Marks)
+
+A hospital patient has a patient history. Each patient has one or more history records (we assume that the initial patient visit is always recorded as an instance of the history). Each patient history record belongs to exactly one patient. Using three example attributes, draw an ERD to represent the above scenario. (Use the UML notation)		(5 Marks)
+
+
+
+SECTION B. TOTAL MARKS FOR THIS SECTION IS 40.
+
+ANSWER ANY TWO QUESTIONS FROM THIS SECTION.  EACH QUESTION IN THIS SECTION CARRIES 20 MARKS.
+
+
+
+Use the Chen notation to draw an ER diagram to represent the following:
+
+Composite attributes 							(2 Marks)
+
+Derived attributes	 							(2 Marks)
+
+Multi-valued attributes 							(2 Marks)
+
+Key attribute	 							(2 Marks)
+
+Use an example to show and explain a Unary relationship in ER modeling.	(3 Marks)
+
+Mention the three types of functional dependency in normalization. 		(3 Marks)
+
+
+
+Given the following relation schema of the Salesperson relation:
+
+EMPLOYEE (EmpID, Fname, Lname, Age, Position, Salary, DeptID)
+
+	Write SQL statements to: -
+
+Show the names of all employees under 30 years of age. 		(2 Marks)
+
+Delete the record of the employee called James. 				(2 Marks)
+
+ Show the names of all salespeople who earn more than 49999 and less than 100000. 										(2 Marks)
+
+
+
+Explain the concepts of cardinality and existence in ER-modelling.		(2 Marks)
+
+A university consists of a number of departments. Each department offers several courses. A number of modules make up each course. Students enroll in a particular course and take modules towards the completion of that course. Each module is taught by a lecturer from the appropriate department, and each lecturer tutors a group of students. Draw an ERD to model the above scenario. (Use the crow-foot notation).				(4 Marks)
+
+
+
+Explain two types of Integrity Constraint (ICs)					(4 Marks)
+
+
+
+Given the following relation schemas:
+
+SALESPERSON (Name, Age, PercentOfQuota, Salary)
+
+ORDERS (Number, CustName, SalespersonName, Amount)
+
+
+
+	Write SQL statements to: -
+
+Create the above relations. 						(4 Marks)
+
+Show the sales person names of all salespeople who have an order with the client ABC Bank. 							(2 Marks)
+
+ Show the names and salary of all salespeople who do not have an order with Abernathy Construction, in ascending order of salary.		(2 Marks) 
+
+ Change the salary of the salesperson called John to 50,000. 	(2 Marks) 
+
+
+
+Consider the relational database schema below: -
+
+Suppliers (sid: integer, sname: varchar, address: string)
+
+Parts (pid: integer, pname: varchar, color:varchar)
+
+Catalog (sid:integer, pid:integer, cost:real)
+
+
+
+Use the chen notation to draw an ERD of the relation schemas above. 	(4 Marks)
+
+Thereafter, write SQL statements to:
+
+Show all parts that have the color Blue. 					(2 Marks)
+
+Show the parts and their cost supplied by the supplier James. 		(2 Marks)
+
+Show all the suppliers who have supplied the part Bolt. 			(2 Marks) 
+
+Remove the details of the part id 2020.					(2 Marks)
+
+Given the relation below:
+
+CourseNo
+
+CourseName
+
+StudentName
+
+Address
+
+Credits
+
+CIS 200
+
+Information Systems
+
+John Warner
+
+23 Main Street
+
+5
+
+CIS 220
+
+Information Systems
+
+Tim Hoffman
+
+87 River Road
+
+5
+
+CIS 220
+
+Information Systems
+
+Jenny Lin
+
+185 Winder Circle
+
+5
+
+CIS 450
+
+Systems Analysis and Design
+
+Alice Chalmers
+
+5483 Ocean Boulevard
+
+5
+
+CIS 480
+
+Communication Networks
+
+John Warner
+
+23 Main Street
+
+5
+
+CIS 480
+
+Communication Networks
+
+Jenny Lin
+
+185 Winder Circle
+
+5
+
+
+
+In what Normal form is this relation? Explain				(2 Marks)
+
+Decompose the relation to eliminate redundancy.			(6 Marks)
+
+
+
+
+
+Draw the context diagram of the Kabarak University e-voting system. 		(4 Marks)
+
+In relation to Q5(a), draw notations used to represent the following components in data flow diagramming.	
+
+Process 									(2 Marks)
+
+Entity 									(2 Marks)
+
+ Data flow 									(2 Marks)
+
+ Data store 								(2 Marks)
+
+Mention TWO problems of data redundancy addressed by the normalization process.	 											(2 Marks)
+
+Given the relational database schema below:
+
+Suppliers (sid: integer, sname: varchar, address: string)
+
+Parts (pid: integer, pname: varchar, color:varchar)
+
+Catalog (sid:integer, pid:integer, cost:real)
+
+Write the SQL statements to:
+
+Record the details of two new suppliers. 					(2 Marks)
+
+Know the number of parts available.					(2 Marks)
+
+Set the primary key of the table Parts using the ALTER statement.	(2 Marks)
+
+As members of Kabarak University family, we purpose at all times and in all places, to set apart in one’s heart, Jesus as Lord. (1 Peter 3:15) 
+
+	  Kabarak University is ISO 9001:2015 Certified
+
+
+
+Page 6 of 6

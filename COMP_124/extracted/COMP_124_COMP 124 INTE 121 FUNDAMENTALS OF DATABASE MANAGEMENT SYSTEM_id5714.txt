@@ -1,0 +1,329 @@
+UNIVERSITY
+
+KABARAK
+
+
+
+UNIVERSITY
+
+KABARAK
+
+
+
+
+
+
+
+UNIVERSITY EXAMINATIONS
+
+MAIN/ NAKURU CAMPUS
+
+
+
+SECOND SEMESTER, 2018/2019 ACADEMIC YEAR
+
+
+
+ EXAMINATION FOR   INFORMATION TECHNOLOGY AND BMIT
+
+
+
+COMP 124/INTE 121: FUNDAMENTALS OF DATABASE MANAGEMENT SYSTEM
+
+STREAM:	DEGREE							TIME: 2 HRS
+
+
+
+EXAMINATION SESSION	: AUGUST	YEAR: 2018		DATE………………
+
+
+
+INSTRUCTIONS
+
+
+
+Question one is compulsory and any other two 
+
+Do not write on the question paper
+
+Show your working clearly
+
+
+
+
+
+QUESTION ONE (30 MARKS)	
+
+State and explain any three characteristic of database approach			(6 marks)
+
+Discuss the computer based controls on the database security			(6 marks)
+
+State any three properties of a relation that you remember			(3 marks)
+
+Define the following terms							(5 marks)	
+
+Transaction
+
+Isolation
+
+Commit
+
+Serializability
+
+lock
+
+consider the Customers table below
+
+
+
+
+
++----+----------+-----+-----------+----------+
+
+| ID | NAME | AGE | ADDRESS   | SALARY   |
+
++----+----------+-----+-----------+----------+
+
+|  1 | Kamau   |  32 | Nairobi 	|  2000.00 |
+
+|  2 | Otieno   |  25 | Nakuru 	 |  1500.00 |
+
+|  3 | kansiime|  23 | Kampala	|  2000.00 |
+
+
+
+SQL> Select Distinct salary from Customers
+
+		Order by salary;
+
+
+
+What will the command do?				 		(2 marks)
+
+What will be the result (draw the table) 					(3 marks)
+
+Write a query that will update ‘Nairobi’ to ‘Kota’ 			( 5 marks)
+
+
+
+QUESTION TWO: (20 MARKS)
+
+Discuss main basic component of a conceptual database design			(5 marks)
+
+What is the difference between Delete and Truncate table			(4 marks)
+
+Define the term Normalization						( 2 marks)
+
+Consider the Staffs table below
+
+
+
+StaffNo
+
+Fname
+
+Position
+
+Salary
+
+BranchNo
+
+Branchaddress
+
+S002
+
+Kay
+
+Manager
+
+50000
+
+B003
+
+Nairobi
+
+S005
+
+Hassan
+
+Ass.  Manager
+
+30000
+
+B004
+
+Mombasa
+
+S007
+
+Jane
+
+HR
+
+45000
+
+B002
+
+Nakuru
+
+S005
+
+Hassan
+
+Ass. Manager
+
+30000
+
+B004
+
+Mombasa
+
+Note: The Primary Key for this staffs relation is BranchNo and StaffNo
+
+Draw the relation on how it will look like in 
+
+INF   									(3 marks)
+
+2NF									(3 marks)
+
+3NF									(3 marks)
+
+
+
+QUESTION THREE: (20 MARKS)
+
+Discuss the properties of transaction   						(4 marks)
+
+State and explain three basic structures of SQL queries				(3 marks)
+
+Define the following terms
+
+Multi valued attribute							 (1 mark)
+
+Composite attribute							(1 mark)
+
+Derived attribute								(1 mark)
+
+With the aid of diagram describe the three level architecture 				 (5 marks)
+
+Write a command that will create a view from customers table below. This view would be used to have name, age from customers table.					(5 marks)
+
+
+
+
+
++----+----------+-----+-----------+----------+
+
+| ID | NAME | AGE | ADDRESS   | SALARY   |
+
++----+----------+-----+-----------+----------+
+
+|  1 | Kamau   |  32 | Nairobi |  2000.00 |
+
+|  2 | Otieno   |  25 | Nakuru   |  1500.00 |
+
+|  3 | kansiime|  23 | Kampala|  2000.00 |
+
+|  4 | Chaitali |  25 | Mumbai    |  6500.00 |
+
+
+
+QUESTION FOUR: (20 MARKS)
+
+Consider the following two tables, Persons and Items table is as follows:
+
+PERSONS TABLE
+
+PersonID
+
+Name
+
+Telephone
+
+001
+
+Mary
+
+723456785
+
+003
+
+Ali
+
+734587633
+
+002
+
+Nyasada
+
+777345679
+
+ITEMS TABLE
+
+ItemNo
+
+ItemName
+
+PersonID
+
+S012
+
+Sugar
+
+005
+
+R013
+
+Rice
+
+004
+
+B002
+
+Banana
+
+006
+
+
+
+
+
+
+
+Insert the three values on both the tables 					(5 marks)
+
+Define the term foreign key 						(2 marks)
+
+Write a command that would join the two table naturally 		(5 marks)
+
+How would the table look like after joining (Draw the table) 		(3 marks)
+
+State and explain the five commonly used constraints in SQL			(5 marks)
+
+
+
+
+
+QUESTION FIVE: (20 MARKS)
+
+Create the table of your choice with five columns and insert five rows		(6 marks)
+
+Write a query that would select a whole table that you have created above 	( 2 marks)
+
+Differentiate between the following terms
+
+Physical database designers and Logical database designers		( 4 marks)
+
+Logical data independence and Physical data independence		( 4 marks)
+
+Degree and Cardinality							( 4 marks)
+
+
+
+
+
+
+
+***************************************
+
+As members of Kabarak University family, we purpose at all times and in all places, to set apart in one’s heart Jesus as Lord. (1 Peter 3:15)
