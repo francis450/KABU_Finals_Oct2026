@@ -48,6 +48,8 @@ Kabarak University · Y1S2 (also examined at Y1S1/Y2S2 and Diploma/Certificate l
 
 **Working set for frequency counting: 35 distinct papers** (P10 folded into P8; P25 folded into P24; P21 counted with P20 where identical). P13's BIBL 210 and BIBL 412 content is ignored entirely — it belongs to other units.
 
+**Excluded paper — book id 6824.** `manifest.json` actually lists **39** BIBL 120 source files, not 38. Book id 6824 ("BIBL 120 NEW TESTAMENT PT", released April 2022) failed text extraction outright — its .docx is corrupt (`extracted/_errors.log`: "FAIL docx: ...id6824.docx — File is not a zip file"). No text could be recovered, so it carries no P-number and contributes nothing to the papers table or the frequency analysis below. It is not a duplicate of any other paper on file; its content is simply unknown.
+
 **Extraction-quality warnings**
 - P14, P17, P23, P25 all contain the *same* mis-pasted blob ("QUESTION THREE PAULINE EPISTLES … Or … QUESTION 2 a. Explain any TWO factors …" repeated 2–3×). This is a Word paste artefact in the examiner's template, not real extra questions — but it does tell you those alternative questions exist in the department's question bank, so treat them as *live* possible questions.
 - P6 is the only paper instructing "Answer ALL questions" and its mark totals (Q2 = 12+14+4 = 30 marks despite the 20-mark norm) do not sum to a clean 100. Flagged in §1.
@@ -97,12 +99,12 @@ Paraphrases count as the same archetype (e.g. "factors that led to the formation
 
 | # | Archetype | Papers | Freq | Band |
 |---|---|---|---|---|
-| A1 | **Canon: criteria/factors/tests by which the 27 NT books were recognised as inspired** | P1(Q2b), P2(Q1b), P3(Q1b), P5(Q1a), P8/P10(Q1a & Q3a), P9(Q1b), P12(Q1a), P13(Q1a), P14, P17(Q4b), P19(Q5b), P20/P21(Q2c), P23(Q1b), P24(Q1c), P27(Q2a), P28(Q2c), P35(Q1d), P15(Q1d) | **18/35** | **Guaranteed** |
+| A1 | **Canon: criteria/factors/tests by which the 27 NT books were recognised as inspired** | P1(Q2b), P2(Q1b), P3(Q1b), P5(Q1a), P8/P10(Q1a & Q3a), P9(Q1a), P12(Q1a), P13(Q1a), P14, P17(Q4b), P19(Q5b), P20/P21(Q2c), P23(Q1b), P24(Q1c), P27(Q2a), P28(Q2c), P35(Q1d), P15(Q1d) | **18/35** | **Guaranteed** |
 | A2 | **Evidences for / defence of the bodily resurrection of Christ (or "disprove a critic")** | P1(Q1b), P2(Q4a), P7(Q1bi), P8/P10(Q1c), P14(Q3a & alt), P15(Q5b), P16(Q1d), P17(alt), P18(Q5c), P19(Q5c), P20/P21(Q4b), P22(Q4a), P23(alt), P24(Q5b), P26(Q5b), P27(Q5a), P28(Q4b), P30(Q4a), P31(Q1a & Q4a), P32(Q4a), P35(Q4b), P37(Q5b), P38(Q1a & Q4a) | **23/35** | **Guaranteed** |
 | A3 | **Hebrews: superiority of Christ over Judaism / OT system (angels, Moses, priesthood, sacrifices)** | P1(Q5), P8/P10(Q3b), P11(Q4a), P12(Q3b), P13(Q3c), P14(Q5b), P16(Q2a), P17(Q5c), P18(Q2b), P19(Q2b), P23(Q5c), P26(Q4a), P29(Q4a), P33(Q4a), P34(Q5a), P35(Q5a), P37(Q2a) | **17/35** | **Guaranteed** |
 | A4 | **James: characteristics/marks of genuine (true) faith vs false faith; "faith without works is dead"** | P2(Q3b), P3(Q4a), P8/P10(Q5c), P12(Q1e), P13(Q5b), P16(Q2c), P17(Q2a), P18(Q1b), P19(Q1b), P22(Q5a), P23(Q2a), P24(Q4b), P27(Q4a), P30(Q5c), P31(Q5c), P32(Q5c), P34(Q4b), P35(Q1c), P36(Q2c), P37(Q4b), P38(Q5b) | **21/35** | **Guaranteed** |
 | A5 | **1 Corinthians: problems/disorders at Corinth + Paul's solutions (or lessons drawn)** | P1(Q3a), P2(Q5b), P3(Q3b), P5(Q3a), P12(Q1d), P13(Q4a), P14(Q3b), P15(Q2a), P16(Q5b), P17(Q3b), P18(Q1c), P19(Q1c), P23(Q3b), P24(Q2b), P26(Q2a), P27(Q1d), P29(Q2b), P30(Q1c), P32(Q1c), P33(Q2c), P35(Q3b), P36(Q4b), P37(Q1d) | **23/35** | **Guaranteed** |
-| A6 | **False teachers: nature / characteristics / damages they cause / why they increase** | P2(Q4c), P3(Q4b), P5(Q3b), P6(Q3b), P7(Q3b), P11(Q2a-c), P13(Q4c), P14(Q4a & Q5a), P15(Q3a), P17(Q4a & Q5a), P22(Q3a & Q5b), P23(Q4a & Q5a), P26(Q5a), P29(Q5a), P30(Q3b), P31(Q3b), P32(Q3b), P33(Q5a), P34(Q1b), P35(Q3a), P36(Q4a), P37(Q3a) | **22/35** | **Guaranteed** |
+| A6 | **False teachers: nature / characteristics / damages they cause / why they increase** | P2(Q4c), P3(Q4b), P4(Q4b), P5(Q3b), P6(Q3b), P7(Q3b), P11(Q2a-c), P13(Q4c), P14(Q4a & Q5a), P15(Q3a), P17(Q4a & Q5a), P22(Q3a & Q5b), P23(Q4a & Q5a), P26(Q5a), P29(Q5a), P30(Q3b), P31(Q3b), P32(Q3b), P33(Q5a), P34(Q1b), P35(Q3a), P36(Q4a), P37(Q3a) | **23/35** | **Guaranteed** |
 | A7 | **Inter-testamental period: political/social/economic/religious forces preparing the world for Christ & spread of Christianity (incl. "FOUR kingdoms" version)** | P1(Q2a), P3(Q1c), P4(Q1b), P9(Q2a), P13(Q1c), P14(Q1b & Q2a), P16(Q3b), P17(Q2a), P18(Q5a), P20/P21(Q1b), P23(Q1c & alt), P28(Q1d), P29(Q5b), P33(Q5b), P34(Q5b), P35(Q5b), P36(Q3b) | **17/35** | **Guaranteed** |
 | A8 | **Divinity/deity of Christ — proofs, instances (esp. in John's Gospel)** | P2(Q2a), P3(Q2a), P4(Q2b), P12(Q1c), P17(Q5b), P18(Q1d), P19(Q1d), P22(Q2b), P23(Q5b), P24(Q2a), P30(Q2c), P31(Q2b), P32(Q2c), P36(Q1c), P8/P10(Q4b) | **15/35** | **Guaranteed** |
 | A9 | **Humanity of Christ / the two natures and their significance** | P2(Q2a), P3(Q2a), P4(Q2b), P18(Q1d), P19(Q1d), P22(Q3b), P30(Q3c), P31(Q3c), P32(Q3c), P36(Q1c), P38(Q3a) | **11/35** | **High-frequency** |
@@ -111,7 +113,7 @@ Paraphrases count as the same archetype (e.g. "factors that led to the formation
 | A12 | **Distinguish/define terms** (Pharisees vs Sadducees; Synoptic Gospels vs John; Justification vs Sanctification; Homologoumena vs Antilegoumena; Canon; Worldview; Apocrypha/Apokalypsis; Cults; Millennium; Testament; Gospel; Canonicity; Ebionites vs Docetists) | P1(Q1a), P2(Q1a), P4(Q1a), P6(Q1a), P11(Q1a), P13(Q2a), P14(Q1a), P15(Q1a), P17(Q1a), P19(Q1a), P24(Q1a), P26(Q1a), P29(Q1a), P33(Q1a), P35(Q1a), P36(Q1a) | **16/35** | **Guaranteed** |
 | A13 | **Second Coming: implications / how the hope shapes present life; preparing for it (1–2 Thess)** | P4(Q4a), P8/P10(Q2b), P11(Q5b), P14(Q4b), P15(Q2b), P16(Q4a), P17(Q4c), P23(Q4b), P24(Q4a), P27(Q3a), P29(Q4c), P33(Q4c) | **12/35** | **High-frequency** |
 | A14 | **Worldview: characteristics of a worldview; secular vs Christian; areas a worldview affects; worldview questions answered by the NT** | P1(Q1a-ii, Q1c), P8/P10(Q1b, Q2a), P11 (implied), P12(Q1b), P13(Q2a-iii), P19(Q1a-iii), P20/P21(Q1a, Q2a), P26(Q1a-ii), P28(Q1a, Q2a), P29(Q1a-ii), P33(Q1a-ii), P38(Q4b) | **12/35** | **High-frequency** |
-| A15 | **Paul's life/background/credentials/qualities → success as missionary; lessons for career** | P1(Q4b), P4(implied), P5(Q4a), P11(Q1d), P13(Q4b), P16(Q1a), P17(Q2b), P22(Q4b), P23(Q2b), P24(Q3b), P29(Q1d), P31(Q4b), P36(Q3a) | **13/35** | **High-frequency** |
+| A15 | **Paul's life/background/credentials/qualities → success as missionary; lessons for career** | P1(Q4b), P4(implied), P5(Q4a), P6(Q3a), P7(Q3a), P11(Q1d), P13(Q4b), P16(Q1a), P17(Q2b), P22(Q4b), P23(Q2b), P24(Q3b), P29(Q1d), P31(Q4b), P36(Q3a) | **15/35** | **Guaranteed** |
 | A16 | **Book of Acts: purposes/motives, themes, growth & spread of the church, Acts 1:8 fulfilment, Luke's authorship** | P3(Q3ai), P5(Q2aii), P6(Q4b), P7(Q2a), P9(Q1d), P13(Q3b), P14(Q2c & alt), P16(Q4c), P18(Q3b), P20/P21(Q1c), P26(Q1d), P28(Q1b), P33(Q1d), P36(Q1d) | **14/35** | **High-frequency** |
 | A17 | **Pauline epistles: classification (Travel/Prison/Pastoral/Eschatological) and/or reasons for writing each** | P2(Q2b), P4(Q3a), P6(Q2a), P11 (implied), P13(Q3a), P14(alt), P16(Q5a), P17(alt), P20/P21(Q3c), P22(Q1a via classification), P23(alt), P28(Q3c), P34(Q1a), P35(Q1b), P36 (implied), P19(Q5a) | **16/35** | **Guaranteed** |
 | A18 | **Why four Gospels / reasons the Gospels were written / distinctive emphasis of each Gospel** | P2(Q1c), P4(Q1d), P6(Q2c), P7(Q1a), P8/P10(Q5a), P9(Q3a), P14(Q2b & alt), P16(Q2b), P17(Q1c), P29(Q1b), P30(Q5a), P31(Q5a), P32(Q5a), P33(Q1b), P36(Q1b), P37(Q4a), P38(Q1b) | **17/35** | **Guaranteed** |
@@ -158,7 +160,7 @@ Paraphrases count as the same archetype (e.g. "factors that led to the formation
 ### TIER 1 — GUARANTEED (10+ / 35 papers). One of these WILL be in Section A and at least two in Section B.
 1. **A5 — 1 Corinthians problems + Paul's solutions** (23/35)
 2. **A2 — Resurrection evidences / disprove the critic** (23/35)
-3. **A6 — False teachers: characteristics, damages, why they multiply** (22/35)
+3. **A6 — False teachers: characteristics, damages, why they multiply** (23/35)
 4. **A4 — James: marks of genuine faith vs false faith** (21/35)
 5. **A1 — Canon: criteria and factors** (18/35)
 6. **A3 — Hebrews: superiority of Christ** (17/35)
@@ -168,9 +170,9 @@ Paraphrases count as the same archetype (e.g. "factors that led to the formation
 10. **A12 — Define/distinguish terms** (16/35)
 11. **A17 — Classification of Pauline epistles & reasons for writing** (16/35)
 12. **A8 — Divinity of Christ (esp. in John)** (15/35)
-13. **A16 — Book of Acts: purposes, themes, church expansion** (14/35)
-14. **A10 — Significance of studying NT Survey** (13/35)
-15. **A15 — Paul's background & qualities for ministry success** (13/35)
+13. **A15 — Paul's background & qualities for ministry success** (15/35)
+14. **A16 — Book of Acts: purposes, themes, church expansion** (14/35)
+15. **A10 — Significance of studying NT Survey** (13/35)
 16. **A19 — 1 Peter on suffering** (13/35)
 
 ### TIER 2 — HIGH-FREQUENCY (6–12 / 35)

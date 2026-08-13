@@ -23,11 +23,11 @@ Kabarak University · Y1S2 · Compiled from 43 past papers (2008–2026) · Reta
 | P14 | 2019 Academic Year, Regular | 5974 | Clean; ASCII-art layout artifacts |
 | P15 | 13/04/2022, 2–4 pm, Sem 1 2022, Y1S2 Regular | 6894 | Clean |
 | P16 | 11/4/2023, 2–4 pm, Sem 1 2023, Y1S2 Regular | 7807 | One mark bracket unclosed: "(4 marks" |
-| P17 | Jan–April 2023, Y1S2 ONLINE | 7808 | **Objective-test format.** Section B items mis-numbered 10) and 11) after Section A already reached 12) |
+| P17 | Jan–April 2023, Y1S2 ONLINE | 7808 | **Objective-test format — flat, unlabelled 1–17 item list (no Section A/B split).** Shares its bank with **P29/P30/P34**, not P19/P22 — same gestures duplication (item 8 "Identify FOUR" vs item 15 "Describe FOUR"), same proposal-benefits/reasons-for-research/interviewer-items/award-ceremony/referencing/introduction-tips/LR-purposes/term-definition items, and the same truncated "D.Wikiped" MCQ option |
 | P18 | 08/08/2023, 2–4 pm, Sem 2 2023, Y2/S2 Regular | 8818 | Clean |
-| P19 | May–Aug 2023, Y1S2 ONLINE, 9–11 am, date "00/08/2023" | 8852 | **Near-duplicate of P17** — identical MCQ/true-false bank and Section B Q1; differs only in Section B second question (LR importance instead of proposal components). Counted separately but flagged |
+| P19 | May–Aug 2023, Y1S2 ONLINE, 9–11 am, date "00/08/2023" | 8852 | **Near-duplicate of P22**, not P17 — shares most of its True/False bank and Section B Q1 (stage fright); differs in a few True/False items and in Section B Q2 (LR importance instead of ethical issues). Counted separately but flagged |
 | P20 | 08/12/2023, 2–4 pm, Sem 3 2023, Y1S2 Regular | 10422 | Clean |
-| P21 | Sept–Dec 2023, Y1S2 Part Time | 10551 | **Content-identical to P12** (same 4 Q1 parts, same Q2–Q5). Counted once in frequency where noted |
+| P21 | Sept–Dec 2023, Y1S2 Part Time | 10551 | **Section B identical to P12**; Q1 differs in one part — P12 asks "things to avoid during an interview," P21 asks for "ethical considerations" instead (the other 3 Q1 parts match). Counted once in frequency where noted |
 | P22 | Sept–Dec 2023, Y1S2 ONLINE | 10552 | Objective-test format; MCQ bank shared with P17/P19 with 2 items swapped |
 | P23 | Jan–April 2024, Y1/S2 ONLINE, date "00/04/2024" | 12501 | Total stated 40 marks; sub-marks sum to 40 |
 | P24 | 12/04/2024, 2–4 pm, Sem 1 2024, Y1/S2 Part-time | 12519 | Section A printed as 30 marks but sub-parts sum to **30? see §1 note** |
@@ -51,7 +51,7 @@ Kabarak University · Y1S2 · Compiled from 43 past papers (2008–2026) · Reta
 | P42 | Jan–April 2026, Y1S2 ONLINE | 18945 | **Content-identical to P37** ("Qualitative and qualitative" typo introduced). Counted once with P37 |
 | P43 | 17/04/2026, 9–11 am, Sem 1 2026, Y1/S2 Regular (CBE) | 18979 | Halved-mark version of P24; "CARRIES 210 MARKS" typo |
 
-**Duplicate handling for §2 frequency counts:** P21≡P12, P27≡P26, P30≡P29 (item bank), P42≡P37, and P19/P22 share P17's objective bank. Where a question archetype appears in a duplicate pair it is counted **once per distinct paper family**, and the pairing is noted in the table. Working set = **43 listed papers, ~38 distinct paper families.**
+**Duplicate handling for §2 frequency counts:** P21≡P12 (Section B only), P27≡P26, P30≡P29 (item bank), P42≡P37, P19 shares most of its bank with P22, and **P17 is a 4th member of the P29/P30/P34 item-bank family** (not a P19/P22 relative, despite the similar "2023 ONLINE" labelling). Where a question archetype appears in a duplicate pair/family it is counted **once per distinct paper family**, and the pairing is noted in the table. Working set = **43 listed papers, ~38 distinct paper families.**
 
 **Extraction quality note:** Papers P1, P2, P13, P14, P23, P25, P29, P30 lost their automatic list numbering, so sub-part letters are reconstructed from the mark values. P17/P19/P22/P29/P30/P34 are online/objective papers where the MCQ answer options survived but any bolding/underlining of the correct answer did not. No diagrams appear in any COMS 120 paper — this unit is entirely text-based (see §6).
 
@@ -78,7 +78,7 @@ Kabarak University · Y1S2 · Compiled from 43 past papers (2008–2026) · Reta
 
 - **"Answer ALL questions."** No choice.
 - Two shapes:
- 1. **Objective + short answer** (P17, P19, P22, P29, P30, P34): 6–10 true/false and MCQ items at 1 mark each, then a block of 2–4 mark short answers, then (in P17/P19/P22) two 12-mark essays.
+ 1. **Objective + short answer** (P17, P19, P22, P29, P30, P34): 6–10 true/false and MCQ items at 1 mark each, then a block of 2–4 mark short answers; only P19/P22 add two 12-mark essays after that — P17/P29/P30/P34 stop at the short-answer block (no essay section).
  2. **All short answer, total stated as 40 marks** (P23, P25).
 - If you are registered online, expect **no Section B choice** — you must be broad, not deep.
 
@@ -97,7 +97,7 @@ Counted across the 43 papers, with duplicate families merged as noted in §0. �
 | 1 | **Importance / significance / purposes of literature review** (4–15 marks; also "steps in carrying out LR", "how LR is acknowledged") ★ | P1, P2, P4, P8, P9, P11, P15, P16, P19, P20, P24, P26/27, P28, P29/30, P31, P32, P34, P35, P36, P37/42, P38, P40, P41, P43 | 24 | **Guaranteed** |
 | 2 | **Podium panic / stage fright** — define, sources/causes, and things you'll do to overcome it ★ ("You have been invited to be the key-note speaker… you have never addressed such a big audience") | P1, P2, P4, P9, P10, P13, P15, P16, P17, P18, P19, P20, P22, P23, P24, P26/27, P28, P31, P32, P35, P38, P39, P40, P41, P43 | 25 | **Guaranteed** |
 | 3 | **Preparing for an interview** — considerations / preparatory measures ★ ("Demonstrate your understanding of any FIVE necessary considerations when preparing for an interview") | P1, P2, P4, P6, P10, P11, P12/21, P14, P15, P16, P18, P23, P24, P25, P28, P32, P35, P37/42 | 18 | **Guaranteed** |
-| 4 | **Qualities an interviewer looks for in an interviewee** ★ | P1, P2, P3, P8, P9, P10 (things to avoid), P11, P13, P14, P18, P24, P28, P29/30, P31, P32, P34, P35, P43 | 18 | **Guaranteed** |
+| 4 | **Qualities an interviewer looks for in an interviewee** ★ | P1, P2, P3, P8, P9, P10 (things to avoid), P11, P13, P14, P17, P18, P24, P28, P29/30, P31, P32, P34, P35, P43 | 19 | **Guaranteed** |
 | 5 | **Qualities of a good public speaker** ★ (usually 4 or 5 points, 8–12 marks) | P1, P2, P6, P10, P12/21, P13, P16 (oratory skills of role model), P39 | 8 | **Guaranteed** |
 | 6 | **Significance / importance of good public speaking skills** ★ | P3, P7, P10, P11, P12/21, P33, P37/42, P39, P41 | 9 | **Guaranteed** |
 | 7 | **Qualitative vs quantitative research — contrast in FIVE points** ★ | P2, P6, P10, P11, P12/21, P15, P16, P17, P19, P20, P22, P25, P26/27, P28, P32, P35, P38, P39, P41, P37/42 | 20 | **Guaranteed** |
@@ -110,22 +110,22 @@ Counted across the 43 papers, with duplicate families merged as noted in §0. �
 | 14 | **Differences between a conversation and a public speech** ★ (2–5 points) | P1, P3, P10, P11, P12/21, P13, P24, P25, P28, P32, P35, P43 | 12 | **Guaranteed** |
 | 15 | **Verbal aspects of delivery (rate, volume, pitch, articulation, pauses…)** ★ | P7, P12/21, P13, P15, P17/19/22 (MCQ), P24, P26/27, P28, P31, P32, P33, P35, P40 | 13 | **Guaranteed** |
 | 16 | **"Research is a scientific process / scientific method / research is empirical" — explain** ★ | P1, P3, P5(implicit), P8, P13, P24, P25, P26/27, P33, P38, P43 | 11 | **High-frequency** |
-| 17 | **Why we conduct research / need for / significance of research (4–5 reasons)** ★ | P1, P2, P7, P11, P18, P20, P23, P28, P29/30, P32, P34, P35, P38, P39, P40 | 15 | **Guaranteed** |
-| 18 | **Types of gestures — identify/describe FOUR (or FIVE categories)** ★ | P7, P20, P24, P25, P28, P29/30, P34, P39 | 8 | **Guaranteed** |
-| 19 | **Methods of introducing a speech / effective introduction** ★ | P2, P4, P5, P6, P8, P10, P12/21, P14, P23, P24, P28, P29/30, P32, P34, P35 | 15 | **Guaranteed** |
+| 17 | **Why we conduct research / need for / significance of research (4–5 reasons)** ★ | P1, P2, P7, P11, P17, P18, P20, P23, P28, P29/30, P32, P34, P35, P38, P39, P40 | 16 | **Guaranteed** |
+| 18 | **Types of gestures — identify/describe FOUR (or FIVE categories)** ★ | P7, P17, P20, P24, P25, P28, P29/30, P34, P39 | 9 | **Guaranteed** |
+| 19 | **Methods of introducing a speech / effective introduction** ★ | P2, P4, P5, P6, P8, P10, P12/21, P14, P17, P23, P24, P28, P29/30, P32, P34, P35 | 16 | **Guaranteed** |
 | 20 | **Extemporaneous method — justify/advantages** ★ (usually FOUR points, 8–12 marks) | P15, P16, P20, P25, P38, P39 | 6 | High-frequency |
 | 21 | **Manuscript / impromptu method — advantages or disadvantages** | P23 (critique impromptu), P26/27 (4 disadv. manuscript), P31 (4 advantages manuscript), P18 (3 modes + merits/demerits) | 4 | High-frequency |
 | 22 | **Types of hypothesis — null vs alternative / null vs directional** ★ | P13, P14, P15, P17, P19, P20, P26/27, P29/30 (MCQ), P31, P39, P22 | 11 | **Guaranteed** |
-| 23 | **Define research terms: population, sample, research design, secondary data, research instruments, validity, theoretical framework** ★ | P3, P7, P8, P11, P15, P20, P22, P28, P29/30, P31, P32, P34, P35 | 13 | **Guaranteed** |
+| 23 | **Define research terms: population, sample, research design, secondary data, research instruments, validity, theoretical framework** ★ | P3, P7, P8, P11, P15, P17, P20, P22, P28, P29/30, P31, P32, P34, P35 | 14 | **Guaranteed** |
 | 24 | **Structure/parts/components of a research proposal (or "key components your proposal should entail")** ★ | P10, P11, P12/21, P17, P28, P29/30, P32, P34, P35, P40 | 10 | **Guaranteed** |
-| 25 | **Benefits/uses of a research proposal (FOUR)** ★ | P18, P28, P29/30, P32, P34, P35 | 6 | High-frequency |
-| 26 | **Referencing: when to reference / why reference / MLA-APA format / "et al" / footnotes / plagiarism** | P3, P4, P6, P8, P9, P16, P29/30, P34 | 8 | **Guaranteed** |
+| 25 | **Benefits/uses of a research proposal (FOUR)** ★ | P17, P18, P28, P29/30, P32, P34, P35 | 7 | High-frequency |
+| 26 | **Referencing: when to reference / why reference / MLA-APA format / "et al" / footnotes / plagiarism** | P3, P4, P6, P8, P9, P16, P17, P29/30, P34 | 9 | **Guaranteed** |
 | 27 | **Visual/audio-visual aids — features, rules for use, justification** | P6(implicit), P7, P14, P33, P37/42, P41 | 6 | High-frequency |
 | 28 | **Basic vs Action research / basic vs applied / two broad categories + COVID-19 vaccine classification** ★ | P14, P18, P20, P23, P38, P39, P41 | 7 | High-frequency |
 | 29 | **Ways of identifying a research problem / criteria for choosing a topic / factors in selecting area of study** | P5, P7, P13, P31, P37/42, P39, P41 | 7 | High-frequency |
 | 30 | **Techniques of concluding a speech / functions of a conclusion** | P3, P5, P33 | 3 | Occasional |
 | 31 | **Speaker element / elements of speech transaction (FOUR key speaker aspects)** ★ | P9, P14, P18, P23 | 4 | High-frequency |
-| 32 | **Award ceremony: presentation speech items + acceptance speech advice** ★ | P28, P29/30, P32, P34, P35 | 5 | High-frequency |
+| 32 | **Award ceremony: presentation speech items + acceptance speech advice** ★ | P17, P28, P29/30, P32, P34, P35 | 6 | High-frequency |
 | 33 | **Types of interviews (describe THREE/FIVE and how you'd use them)** | P13, P14, P16 | 3 | Occasional |
 | 34 | **Roles of interviewer and interviewee** | P4, P8, P18, P36 | 4 | High-frequency |
 | 35 | **Data collection methods — explain FOUR with illustrations** ★ | P26/27, P31, P40 | 3 | Occasional |
@@ -143,6 +143,7 @@ Counted across the 43 papers, with duplicate families merged as noted in §0. �
 | 47 | **Research categorised by purpose / method of data collection / method of data analysis** | P33 | 1 | Rare |
 | 48 | **Empirical vs historical literature (differentiate)** | P39 | 1 | Rare |
 | 49 | **Primary vs secondary data** | P22, P31, P39 | 3 | Occasional |
+| 50 | **Types of speaking situations — outline/describe THREE** | P28, P32, P35 | 3 | Occasional |
 
 > **Reading-skills note (archetype 37):** SQ3R, vocalization, purposes of reading appear **only** in the 2008/09 papers (P3, P4, P6, P8) and vanish entirely from 2018 onwards. Treat as **historical**, not exam-likely — but it costs 20 minutes to learn SQ3R, so learn it as insurance only after everything above is solid.
 
@@ -290,7 +291,7 @@ Papers ask variously for **FIVE sampling methods** (P10, P11, P12/21, P28, P32, 
 8. **Quota** — fixed numbers per category, filled non-randomly.
 9. **Snowball** — existing respondents refer further respondents; used for hidden populations.
 
-⚠ **Objective-paper trap:** P17, P19, P22 all ask "Which one of the following does NOT fit under probability sampling? Cluster / Systematic / Stratified / **Snowballing**" — answer **Snowballing**. P22 also asserts "**Snowball is a probability sampling method** — True/False": answer **False**. Do not be talked out of this by the phrasing.
+⚠ **Objective-paper trap:** P19 and P22 both ask "Which one of the following does NOT fit under probability sampling? Cluster / Systematic / Stratified / **Snowballing**" — answer **Snowballing**. P22 also asserts "**Snowball is a probability sampling method** — True/False": answer **False**. Do not be talked out of this by the phrasing. (P17 does not contain this item — its objective bank is the P29/P30/P34 family, not P19/P22's.)
 
 **Significance of sampling before data collection (FOUR points, 8 marks — 11 papers):**
 1. **Economy** — studying a subset drastically cuts the cost of data collection, printing, travel and analysis compared with a census.
@@ -490,7 +491,7 @@ Asked as "FIVE verbal aspects of delivery… and how you would use them" (P28, P
 8. **Fluency** — smooth, uninterrupted flow without unnecessary repetition or restarts.
 9. **Language choice** — vocabulary pitched to the audience, correct grammar, concrete words, avoidance of jargon and slang.
 
-⚠ **Objective-paper trap:** "Which of the following is **not** an aspect of verbal delivery? Rate / Articulation / Pitch / **Gestures**" (P17, P19, P22) — answer **Gestures** (that is non-verbal).
+⚠ **Objective-paper trap:** "Which of the following is **not** an aspect of verbal delivery? Rate / Articulation / Pitch / **Gestures**" (P19, P22) — answer **Gestures** (that is non-verbal).
 
 ---
 
@@ -540,7 +541,7 @@ Asked as "FIVE verbal aspects of delivery… and how you would use them" (P28, P
 11. **Good time management** — keeps within the allocated time, with a clear beginning and a planned conclusion.
 12. **Organisation** — a clear structure with signposting so the audience always knows where they are.
 
-⚠ **Objective-paper trap:** "**Intelligence is the key determining of a good public speaker** — True/False" (P17, P19) → **False**. Public speaking excellence rests on preparation, practice and delivery skill, not raw intelligence.
+⚠ **Objective-paper trap:** "**Intelligence is the key determining of a good public speaker** — True/False" (P19) → **False**. Public speaking excellence rests on preparation, practice and delivery skill, not raw intelligence.
 
 *P16's variant asks for "FIVE oratory skills you admire about your public speaking role model (10 marks)" — the same list, but **name an actual speaker** and tie each quality to a concrete observation of them. Marks are lost for a generic list with no named role model.*
 
@@ -634,7 +635,7 @@ A good research problem is:
 10. **Delimited in scope** — bounded geographically, temporally and conceptually so it is manageable.
 11. **It can be stated as a question or hypothesis** that admits of an answer.
 
-⚠ **Objective-paper trap:** "Which of the following is the engine of a research process? Status quo / **Problem** / Significance / Hypothesis" (P17, P19, P22) → **Problem**. This is also why P16 phrases it "The research problem is the **engine** of any research process" and P12/P21 say it is the "**heart** of every research process".
+⚠ **Objective-paper trap:** "Which of the following is the engine of a research process? Status quo / **Problem** / Significance / Hypothesis" (P19, P22) → **Problem**. This is also why P16 phrases it "The research problem is the **engine** of any research process" and P12/P21 say it is the "**heart** of every research process".
 
 **Ways of identifying a research problem (P13, P31, P39 "FIVE ways/FOUR ways"; P5 "criteria for choosing the right research topic"; P37/P42, P41 "factors when selecting an area of study"):**
 1. **Reading existing literature** — journal articles, theses and reviews explicitly list "areas for further research"; contradictions between studies also signal problems.
@@ -658,7 +659,7 @@ A good research problem is:
 
 **Non-directional vs directional (P26/27, P31 ask "Differentiate a null and a **directional** hypothesis"):** a **non-directional** alternative predicts that a difference exists but not which way ("there is a significant difference"); a **directional** one specifies the direction of the relationship ("students who use AI tools score **significantly lower** than those who do not"). So the contrast the paper wants is: the null asserts no effect and is the one tested for rejection, whereas the directional hypothesis asserts both the existence and the specific direction of the effect.
 
-⚠ **Objective-paper trap:** "**A researcher seeks to reject any null hypothesis** — True/False" (P17, P19, P22). This is deliberately awkward. Strictly, a researcher tests the null and rejects it **only if the evidence warrants** — the aim is not automatic rejection, and failing to reject is a legitimate result. Given the phrasing "any null hypothesis", mark it **False** and, if space allows on a short-answer version, add the one-line justification above. Also: "hypothesis" in the MCQ = "**C. A tentative statement that can be tested**"; and "Research justification is synonymous to rationale — True/False" → **True**.
+⚠ **Objective-paper trap:** "**A researcher seeks to reject any null hypothesis** — True/False" (P19, P22). This is deliberately awkward. Strictly, a researcher tests the null and rejects it **only if the evidence warrants** — the aim is not automatic rejection, and failing to reject is a legitimate result. Given the phrasing "any null hypothesis", mark it **False** and, if space allows on a short-answer version, add the one-line justification above. Also: "hypothesis" in the MCQ = "**C. A tentative statement that can be tested**" — this one is from the **P17/P29/P30/P34** bank, not P19/P22; and "Research justification is synonymous to rationale — True/False" (P19, P22) → **True**.
 
 ---
 
@@ -700,7 +701,7 @@ A good research problem is:
 
 **The four modes:** *impromptu* (spoken on the spur of the moment with no preparation), *extemporaneous* (thoroughly prepared and rehearsed but delivered conversationally from brief notes/an outline), *manuscript* (read word-for-word from a full written text), *memorised* (a full text learned by heart and recited).
 
-⚠ **MCQ trap:** "Which one of the following is **not** a mode of speech presentation? impromptu / **Conversational** / manuscript / extemporaneous" (P17, P19, P22) → **Conversational**.
+⚠ **MCQ trap:** "Which one of the following is **not** a mode of speech presentation? impromptu / **Conversational** / manuscript / extemporaneous" (P19, P22) → **Conversational**.
 
 **Justifications for extemporaneous delivery (FOUR points, 8–12 marks — P15, P16, P20, P38, P39; THREE advantages P25, P38):**
 1. **It combines preparation with naturalness** — the content is researched and structured in advance, yet the wording is generated in the moment, so the speech sounds spontaneous and conversational rather than recited.
@@ -912,19 +913,29 @@ Asked as "explain how you would use **FOUR** data collection methods" with clear
 
 ---
 
+### 5.29 Types of speaking situations (Occasional — P28, P32, P35; 3 marks)
+
+Asked as "Outline/Describe THREE types of speaking situations" — a naming-plus-one-line item, so pick any three and give one identifying feature each:
+1. **Public speaking** — one speaker addresses a large audience in a formal, structured setting (a lecture, sermon, ceremony speech); roles of speaker and listener are fixed for the duration.
+2. **Interview** — a structured, largely two-person exchange (interviewer and interviewee) built around a prepared set of questions, used to select, appraise or gather information.
+3. **Group discussion / conference** — several participants share the floor roughly equally around a common topic (a seminar, panel, committee meeting), with turns exchanged among many speakers rather than held by one.
+4. **Interpersonal conversation** — informal, spontaneous talk between two or a few people, with no fixed structure, agenda or audience.
+*(Any three, named plus one line each, earns full marks — this is an identification item, not an essay.)*
+
+---
+
 ## 6. Figure-dependent questions
 
 **Good news: there are essentially none.** COMS 120 papers across all 43 files contain **no circuit diagrams, graphs, tables of data, or figures** that a candidate must read to answer. Everything needed is in the prose. The following are the only items where the extraction may have dropped something you should verify against the original file:
 
-1. **P29 / P30 / P34 — MCQ formatting.** In P29 the option list for item 2 came through mangled as "A. Research articles B.Textbooks C.Interviews D.Wikiped" (truncated "Wikipedia"). The options are recoverable from P30/P34, but if your sitting uses this bank, read the printed options carefully — one may have been altered.
-2. **P29 item 8 vs item 15** both ask about types of gestures ("Identify FOUR" then "Describe FOUR"), and P34 repeats the same pair. This looks like an editing error rather than lost content, but check whether the original distinguishes them (identify = name only; describe = name + explain). **Answer accordingly: names for "identify", names + one line each for "describe".**
-3. **P17 Section B numbering** restarts at "10)" and "11)" after Section A already used 11) and 12) — the original may have a page break or heading that clarifies. Not content-critical.
-4. **P3's MLA reference strings** — the two source citations are so scrambled in the extraction that the original print layout (which may have used line breaks to separate elements) should be checked. See §5.24 for how to answer regardless.
-5. **P23, P14** show ASCII-art/table-layout artifacts where the topic-choice boxes sat. In P14 the two alternative topics ("Challenges faced by Kenya Defense Forces" / "Effect of free education on quality of education services") survived; confirm no third option was lost.
-6. **P36's Q2 topic** ("computer literacy **to** the implementation of CBE curriculum") may be mis-transcribed rather than mis-printed. Check the original wording — but answer it as reconstructed in §4.1 either way.
-7. **P13** has an item — "Research is a scientific process discuss" (Q4b) — with **no mark allocation printed at all**. Verify against the original; if it genuinely carries no marks, allocate time on the assumption it is worth the balance of that question's 20 marks (i.e. ~10 marks) and answer at §5.13's 10-mark depth.
+1. **P17 / P29 / P30 / P34 — MCQ formatting.** In P29 (and identically in P17) the option list for the "primary source of data" item came through mangled as "A. Research articles B.Textbooks C.Interviews D.Wikiped" (truncated "Wikipedia"). The options are recoverable from P30/P34, but if your sitting uses this bank, read the printed options carefully — one may have been altered.
+2. **Item 8 vs item 15** in this shared bank both ask about types of gestures ("Identify FOUR" then "Describe FOUR") — the duplication appears in **P17, P29, P30 and P34 alike**. This looks like an editing error rather than lost content, but check whether the original distinguishes them (identify = name only; describe = name + explain). **Answer accordingly: names for "identify", names + one line each for "describe".**
+3. **P3's MLA reference strings** — the two source citations are so scrambled in the extraction that the original print layout (which may have used line breaks to separate elements) should be checked. See §5.24 for how to answer regardless.
+4. **P23, P14** show ASCII-art/table-layout artifacts where the topic-choice boxes sat. In P14 the two alternative topics ("Challenges faced by Kenya Defense Forces" / "Effect of free education on quality of education services") survived; confirm no third option was lost.
+5. **P36's Q2 topic** ("computer literacy **to** the implementation of CBE curriculum") may be mis-transcribed rather than mis-printed. Check the original wording — but answer it as reconstructed in §4.1 either way.
+6. **P13** has an item — "Research is a scientific process discuss" (Q4b) — with **no mark allocation printed at all**. Verify against the original; if it genuinely carries no marks, allocate time on the assumption it is worth the balance of that question's 20 marks (i.e. ~10 marks) and answer at §5.13's 10-mark depth.
 
-**Action:** because none of these are diagrams, you do not need to hunt down image files. Just open P3, P13, P14, P17, P29 and P36 once to confirm the six items above, then work entirely from text.
+**Action:** because none of these are diagrams, you do not need to hunt down image files. Just open P3, P13, P14, P17, P29 and P36 once to confirm the five items above, then work entirely from text.
 
 ---
 

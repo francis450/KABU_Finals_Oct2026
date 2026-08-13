@@ -25,7 +25,7 @@ Kabarak University · Y1S2 · Compiled from 9 past papers · Retake sitting: mid
   - Q1(d): commands under "**DCL** and TCL" (P5) vs "**DML** and TCL" (P8);
   - Q4(c)(i): "Draw an **EER** diagram for the bank" (P5) vs "Draw an **ER** diagram for the bank" (P8).
   They are therefore **one paper design sat twice**. In §2 I list both P-numbers but you should read "P5+P8" as *one* distinct design when judging how many independent times a topic was set.
-- **P1 and P2 are not duplicates but are ~90% overlapping** (same compulsory question content, same scenarios, same relation schemas; P2 re-labels sections and swaps "Multi-valued attributes"→"Derived attributes", "Abernathy"→some names, `Courses`→`Units`, `blue`→`red`, `James`→`Peter`, `Nails`→`Hammer`, "Intro to Business"→"Basic Accountancy"). Both are counted, but note that **the same author clearly recycles this bank of questions with cosmetic edits — that is exactly why the frequency table below is so predictive.**
+- **P1 and P2 are not duplicates but are ~90% overlapping** (same compulsory question content, same scenarios, same relation schemas; P2 re-labels sections and swaps "Multi-valued attributes"→"Derived attributes", `Courses`→`Units`, `blue`→`red`, `James`→`Peter`, `Nails`→`Hammer`, "Intro to Business"→"Basic Accountancy"). (The SALESPERSON/ORDERS "has an order with Abernathy Construction" wording is *not* swapped between P1 and P2 — both use "Abernathy Construction" identically; the real customer-name variation on that question is across other paper pairs — P6 uses "Kabarak University"/"KCB Bank", P7 uses "ABC Bank" and "Abernathy Construction" — see §4.5.) Both P1/P2 are counted, but note that **the same author clearly recycles this bank of questions with cosmetic edits — that is exactly why the frequency table below is so predictive.**
 
 ### Two visible paper "lineages"
 
@@ -645,12 +645,20 @@ ALTER TABLE EMPLOYEE ADD Dependents INT;                  -- new column
 ALTER TABLE EMPLOYEE RENAME COLUMN Ename TO EmployeeName;
 DROP TABLE EMPLOYEE;
 ```
-**P6/P7 STUDENT queries — `STUDENT (StudID, Fname, Lname, Age, School, DeptID)`:**
+**P6 STUDENT queries — `STUDENT (StudID, Fname, Lname, Age, School, DeptID)`:**
 ```sql
 SELECT Fname, Lname FROM STUDENT WHERE Age < 30;
 DELETE FROM STUDENT WHERE Fname = 'John';          -- add AND Lname='…' in practice: names aren't unique
 SELECT * FROM STUDENT WHERE Age BETWEEN 18 AND 30;
 ```
+
+**P7 EMPLOYEE queries (different relation and different query targets — do not confuse with P6 above) — `EMPLOYEE (EmpID, Fname, Lname, Age, Position, DeptID)`:**
+```sql
+SELECT Fname, Lname FROM EMPLOYEE WHERE Age < 30;
+DELETE FROM EMPLOYEE WHERE Fname = 'James';         -- P7 names the employee 'James', not 'John'
+SELECT Name FROM SALESPERSON WHERE Salary > 49999 AND Salary < 100000;  -- a salary filter, not an age BETWEEN
+```
+> ⚠ P7's third sub-part is worded "Show the names of all salespeople who earn more than 49999 and less than 100000" under the same EMPLOYEE-labelled block (another of P7's mislabels, per §4.7's earlier note) — it is a salary range query, not a BETWEEN-on-age query, and it duplicates the SALESPERSON archetype in §4.5(d) rather than extending the EMPLOYEE/STUDENT pattern. Answer it against whichever relation the question actually names.
 **P9 Q1d — create the `teams` table from the field specification (4 marks):**
 
 | Fieldname | Datatype | Size | Required |
