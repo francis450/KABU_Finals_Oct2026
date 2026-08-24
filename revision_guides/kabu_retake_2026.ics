@@ -1,0 +1,938 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Francis Kamande//Kabu Retake Oct 2026//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Kabu Retake Oct 2026
+X-WR-TIMEZONE:Africa/Nairobi
+BEGIN:VTIMEZONE
+TZID:Africa/Nairobi
+BEGIN:STANDARD
+DTSTART:19700101T000000
+TZOFFSETFROM:+0300
+TZOFFSETTO:+0300
+TZNAME:EAT
+END:STANDARD
+END:VTIMEZONE
+BEGIN:VEVENT
+UID:kabu-retake-2026-001@francis-local
+DTSTAMP:20260824T000000Z
+DTSTART;TZID=Africa/Nairobi:20260824T060000
+DTEND;TZID=Africa/Nairobi:20260824T071500
+SUMMARY:PHYS: semiconductor foundations
+DESCRIPTION:Sec7 Wk1: band theory\, doping\, p-type\, excitation mechanisms
+ . Drill Sec4.19-4.21 (three rare-but-solvable calcs).
+END:VEVENT
+BEGIN:VEVENT
+UID:kabu-retake-2026-002@francis-local
+DTSTAMP:20260824T000000Z
+DTSTART;TZID=Africa/Nairobi:20260824T193000
+DTEND;TZID=Africa/Nairobi:20260824T204500
+SUMMARY:BIBL: framework & vocabulary
+DESCRIPTION:Sec7 Wk1: 27-book classification\, three/five-fold division\, S
+ ec5.8 definitions list (16/35 papers)\, key vocabulary (canon\, testament\
+ , gospel\, canonicity\, worldview\, apocalypse\, apocrypha\, homologoumena
+ /antilegoumena\, millennium\, synoptic problem).
+END:VEVENT
+BEGIN:VEVENT
+UID:kabu-retake-2026-003@francis-local
+DTSTAMP:20260824T000000Z
+DTSTART;TZID=Africa/Nairobi:20260825T060000
+DTEND;TZID=Africa/Nairobi:20260825T071500
+SUMMARY:COMP: DB foundations & environment
+DESCRIPTION:Sec7 Wk1: definitions (data\, database\, DBMS\, data model\, re
+ lation\, attribute\, tuple\, schema vs instance)\, file-based approach + 6
+  limitations\, database-approach features\, info-system types.
+END:VEVENT
+BEGIN:VEVENT
+UID:kabu-retake-2026-004@francis-local
+DTSTAMP:20260824T000000Z
+DTSTART;TZID=Africa/Nairobi:20260825T193000
+DTEND;TZID=Africa/Nairobi:20260825T204500
+SUMMARY:COMS: research foundations
+DESCRIPTION:Sec7 Wk1: why we conduct research (Sec5.14\, 15 papers)\, resea
+ rch is scientific/empirical/cumulative (Sec5.13\, 11 papers)\, basic vs ap
+ plied vs action research\, research-process steps + MCQ traps.
+END:VEVENT
+BEGIN:VEVENT
+UID:kabu-retake-2026-005@francis-local
+DTSTAMP:20260824T000000Z
+DTSTART;TZID=Africa/Nairobi:20260826T060000
+DTEND;TZID=Africa/Nairobi:20260826T071500
+SUMMARY:Catch-up: weakest topic from Mon-Tue
+DESCRIPTION:Buffer slot -- revisit whichever of PHYS/BIBL/COMP/COMS from Mo
+ n/Tue needs reinforcing. Not a new unit.
+END:VEVENT
+BEGIN:VEVENT
+UID:kabu-retake-2026-006@francis-local
+DTSTAMP:20260824T000000Z
+DTSTART;TZID=Africa/Nairobi:20260826T193000
+DTEND;TZID=Africa/Nairobi:20260826T204500
+SUMMARY:BIBL: canon + historical background
+DESCRIPTION:Sec7 Wk2: canon criteria vs the historical factors that forced 
+ canonisation (A1 -- two different answers\, know both)\, inter-testamental
+  four-kingdom table + four-category table (A7)\, antilegoumena disputes (A
+ 25)\, Judaizers/Gnostics/Ebionites/Docetists (A45).
+END:VEVENT
+BEGIN:VEVENT
+UID:kabu-retake-2026-007@francis-local
+DTSTAMP:20260824T000000Z
+DTSTART;TZID=Africa/Nairobi:20260827T060000
+DTEND;TZID=Africa/Nairobi:20260827T071500
+SUMMARY:PHYS: the pn junction
+DESCRIPTION:Sec7 Wk2: depletion-layer + barrier-potential formation\, forwa
+ rd/reverse behaviour\, fabrication methods. Hammer V_bi (Sec4.2) all three
+  variants\, incl. the n_i=10^20 cm^-3 error line and the P5/P6 Boltzmann t
+ ypo.
+END:VEVENT
+BEGIN:VEVENT
+UID:kabu-retake-2026-008@francis-local
+DTSTAMP:20260824T000000Z
+DTSTART;TZID=Africa/Nairobi:20260827T193000
+DTEND;TZID=Africa/Nairobi:20260827T204500
+SUMMARY:COMS: the research problem & proposal skeleton
+DESCRIPTION:Sec7 Wk2: qualities of a good research problem (Sec5.15\, 13 pa
+ pers)\, ways of identifying a research problem (7 papers)\, proposal struc
+ ture + four/five chapters of a study (Sec4.5\, 10 papers)\, parts of a res
+ earch report.
+END:VEVENT
+BEGIN:VEVENT
+UID:kabu-retake-2026-009@francis-local
+DTSTAMP:20260824T000000Z
+DTSTART;TZID=Africa/Nairobi:20260828T060000
+DTEND;TZID=Africa/Nairobi:20260828T071500
+SUMMARY:COMP: three-level architecture
+DESCRIPTION:Sec7 Wk2: ANSI-SPARC diagram from memory\, all three levels at 
+ 2 marks each\, logical vs physical data independence\, three-tier client/s
+ erver + justification. Guaranteed 6-mark block in 6/9 papers -- over-learn
+  it.
+END:VEVENT
+BEGIN:VEVENT
+UID:kabu-retake-2026-010@francis-local
+DTSTAMP:20260824T000000Z
+DTSTART;TZID=Africa/Nairobi:20260828T193000
+DTEND;TZID=Africa/Nairobi:20260828T204500
+SUMMARY:Flashcard review: all 4 units
+DESCRIPTION:20-30 min per unit\, spaced repetition of this week's material.
+  No new content.
+END:VEVENT
+BEGIN:VEVENT
+UID:kabu-retake-2026-011@francis-local
+DTSTAMP:20260824T000000Z
+DTSTART;TZID=Africa/Nairobi:20260829T080000
+DTEND;TZID=Africa/Nairobi:20260829T120000
+SUMMARY:Wk1 Sat: BIBL chart + PHYS Sec4.19-4.21 + COMP diagram + COMS 1-pag
+ e sheet
+DESCRIPTION:BIBL: one-page book chart + 20-item definitions flashcard set r
+ ecited cold. PHYS: Sec4.19-4.21 calculations timed. COMP: three-level arch
+ itecture diagram from memory. COMS: one-page sheet -- 10 reasons for resea
+ rch / 10 features of scientific research / research-process sequence.
+END:VEVENT
+BEGIN:VEVENT
+UID:kabu-retake-2026-012@francis-local
+DTSTAMP:20260824T000000Z
+DTSTART;TZID=Africa/Nairobi:20260831T060000
+DTEND;TZID=Africa/Nairobi:20260831T071500
+SUMMARY:PHYS: diodes -- theory + Shockley
+DESCRIPTION:Sec7 Wk3: I/V characteristics Si vs Ge\, threshold/breakdown vo
+ ltage\, full lab-experiment description (6-9 marks in 8 papers)\, Zener ch
+ aracteristics + regulation. Drill Sec4.3 Shockley in all 4 printed forms (
+ 300K\, 400K\, I_S=10nA\, P3 reverse-bias/I_S=0.1A).
+END:VEVENT
+BEGIN:VEVENT
+UID:kabu-retake-2026-013@francis-local
+DTSTAMP:20260824T000000Z
+DTSTART;TZID=Africa/Nairobi:20260831T193000
+DTEND;TZID=Africa/Nairobi:20260831T204500
+SUMMARY:BIBL: the Gospels
+DESCRIPTION:Sec7 Wk3: A18 (why four Gospels)\, A32 (special features of eac
+ h)\, A31 (synoptic problem + solutions\, John vs Synoptics)\, A26 (theme o
+ f each Gospel). Four-faces scheme (King/Servant/Son of Man/Son of God).
+END:VEVENT
+BEGIN:VEVENT
+UID:kabu-retake-2026-014@francis-local
+DTSTAMP:20260824T000000Z
+DTSTART;TZID=Africa/Nairobi:20260901T060000
+DTEND;TZID=Africa/Nairobi:20260901T071500
+SUMMARY:COMP: ER modelling vocabulary
+DESCRIPTION:Sec7 Wk3: entity/attribute/key/composite/multi-valued/derived w
+ ith symbol+definition+example in Chen notation\, strong vs weak entity\, p
+ articipant/degree/entity instance\, unary/recursive relationships\, cardin
+ ality ratios. Practise Chen\, crow's-foot and UML side by side -- papers s
+ witch notation without warning.
+END:VEVENT
+BEGIN:VEVENT
+UID:kabu-retake-2026-015@francis-local
+DTSTAMP:20260824T000000Z
+DTSTART;TZID=Africa/Nairobi:20260901T193000
+DTEND;TZID=Africa/Nairobi:20260901T204500
+SUMMARY:COMS: the formulation drill
+DESCRIPTION:Sec7 Wk3: Sec4.1 as a drill not reading -- for each of 6 real t
+ opics (CBE implementation\, English performance Nakuru\, social media & fa
+ mily relations\, AI & academic performance\, online teaching\, social medi
+ a & adolescent mental health) write topic + 2 objectives + 2 research ques
+ tions + 2 hypotheses (null/directional) + 3-move problem statement. Plus t
+ ypes of hypothesis (11 papers).
+END:VEVENT
+BEGIN:VEVENT
+UID:kabu-retake-2026-016@francis-local
+DTSTAMP:20260824T000000Z
+DTSTART;TZID=Africa/Nairobi:20260902T060000
+DTEND;TZID=Africa/Nairobi:20260902T071500
+SUMMARY:Catch-up: weakest topic from Mon-Tue
+DESCRIPTION:Buffer slot -- revisit whichever of PHYS/BIBL/COMP/COMS from Mo
+ n/Tue needs reinforcing. Not a new unit.
+END:VEVENT
+BEGIN:VEVENT
+UID:kabu-retake-2026-017@francis-local
+DTSTAMP:20260824T000000Z
+DTSTART;TZID=Africa/Nairobi:20260902T193000
+DTEND;TZID=Africa/Nairobi:20260902T204500
+SUMMARY:BIBL: Christ -- person\, work\, resurrection
+DESCRIPTION:Sec7 Wk4: A8 (divinity -- John's 7 signs + I AM)\, A9 (humanity
+ \, two natures)\, A21 (I AM statements + lessons)\, A2 (resurrection evide
+ nces -- biggest archetype\, 23/35\, plus 4-mark implications variant)\, A3
+ 6 (importance of the cross)\, A49 (Messianic fulfilment).
+END:VEVENT
+BEGIN:VEVENT
+UID:kabu-retake-2026-018@francis-local
+DTSTAMP:20260824T000000Z
+DTSTART;TZID=Africa/Nairobi:20260903T060000
+DTEND;TZID=Africa/Nairobi:20260903T071500
+SUMMARY:PHYS: diode circuits & rectifiers
+DESCRIPTION:Sec7 Wk4: half-wave/bridge/centre-tapped operation\, waveforms\
+ , ripple\, filter capacitor\, bridge advantages. Sec4.10(a)-(g) numericall
+ y incl. the under-specified P2 bridge question and garbled P18 input -- pr
+ actise writing the flag sentence. Plus voltage multipliers\, LED/7-segment
+ \, clipper/clamper.
+END:VEVENT
+BEGIN:VEVENT
+UID:kabu-retake-2026-019@francis-local
+DTSTAMP:20260824T000000Z
+DTSTART;TZID=Africa/Nairobi:20260903T193000
+DTEND;TZID=Africa/Nairobi:20260903T204500
+SUMMARY:COMS: methodology -- sampling\, data collection\, ethics
+DESCRIPTION:Sec7 Wk4: sampling methods full taxonomy incl. snowballing trap
+ s (14 papers)\, significance of sampling (11 papers)\, data collection met
+ hods\, ethical considerations -- ten principles cuttable to 3/4/5 points (
+ 15 papers)\, Sec5.17 research terms.
+END:VEVENT
+BEGIN:VEVENT
+UID:kabu-retake-2026-020@francis-local
+DTSTAMP:20260824T000000Z
+DTSTART;TZID=Africa/Nairobi:20260904T060000
+DTEND;TZID=Africa/Nairobi:20260904T071500
+SUMMARY:COMP: the 4 recurring ER scenarios
+DESCRIPTION:Sec7 Wk4: draw each 3x in the notation each paper requests -- u
+ niversity/departments/courses/modules\, college/classes/teachers/rooms\, h
+ ospital patient/history (weak-entity case)\, Suppliers/Parts/Catalog. Plus
+  P9 Q4's mini-scenarios and the bank specialisation/EER.
+END:VEVENT
+BEGIN:VEVENT
+UID:kabu-retake-2026-021@francis-local
+DTSTAMP:20260824T000000Z
+DTSTART;TZID=Africa/Nairobi:20260904T193000
+DTEND;TZID=Africa/Nairobi:20260904T204500
+SUMMARY:Flashcard review: all 4 units
+DESCRIPTION:20-30 min per unit\, spaced repetition of this week's material.
+  No new content.
+END:VEVENT
+BEGIN:VEVENT
+UID:kabu-retake-2026-022@francis-local
+DTSTAMP:20260824T000000Z
+DTSTART;TZID=Africa/Nairobi:20260905T080000
+DTEND;TZID=Africa/Nairobi:20260905T120000
+SUMMARY:Wk2 Sat: BIBL Gospel table + resurrection list + PHYS Sec4.10 + COM
+ P ER scenarios + COMS formulation sets
+DESCRIPTION:BIBL: Gospel x audience x symbol x key-word x features table\, 
+ nine-point resurrection list at 4/8/10/12 marks. PHYS: Sec4.10 set timed. 
+ COMP: all 4 ER scenarios from a blank page. COMS: 6 completed formulation 
+ sets self-marked\, target <12 min each.
+END:VEVENT
+BEGIN:VEVENT
+UID:kabu-retake-2026-023@francis-local
+DTSTAMP:20260824T000000Z
+DTSTART;TZID=Africa/Nairobi:20260907T060000
+DTEND;TZID=Africa/Nairobi:20260907T071500
+SUMMARY:PHYS: BJT fundamentals
+DESCRIPTION:Sec7 Wk5: structure/symbols\, PNP vs NPN\, I_E=I_B+I_C\, alpha/
+ beta relationships. Drill Sec4.1 (beta=139) and Sec4.5 (alpha) to 30 secon
+ ds. Operating regions + bias table\, CE characteristic sketch\, CB/CE bias
+  circuits\, BJT as a switch.
+END:VEVENT
+BEGIN:VEVENT
+UID:kabu-retake-2026-024@francis-local
+DTSTAMP:20260824T000000Z
+DTSTART;TZID=Africa/Nairobi:20260907T193000
+DTEND;TZID=Africa/Nairobi:20260907T204500
+SUMMARY:BIBL: Acts & the early church
+DESCRIPTION:Sec7 Wk5: A16 (purposes/motives of Acts\, Acts 1:8 outline\, Sp
+ irit's role\, Gentile mission)\, A43 (Great Commission)\, A15 (Paul's back
+ ground/credentials -- bridges Acts and epistles). Three missionary journey
+ s + Jerusalem Council.
+END:VEVENT
+BEGIN:VEVENT
+UID:kabu-retake-2026-025@francis-local
+DTSTAMP:20260824T000000Z
+DTSTART;TZID=Africa/Nairobi:20260908T060000
+DTEND;TZID=Africa/Nairobi:20260908T071500
+SUMMARY:COMP: relational mapping\, keys & integrity
+DESCRIPTION:Sec7 Wk5: relational data model properties\, candidate/primary/
+ alternate/foreign keys\, entity/referential/domain/enterprise integrity co
+ nstraints + mechanisms\, M:N relationships -> bridge relations\, propertie
+ s of a normalized relation.
+END:VEVENT
+BEGIN:VEVENT
+UID:kabu-retake-2026-026@francis-local
+DTSTAMP:20260824T000000Z
+DTSTART;TZID=Africa/Nairobi:20260908T193000
+DTEND;TZID=Africa/Nairobi:20260908T204500
+SUMMARY:COMS: literature review
+DESCRIPTION:Sec7 Wk5: importance/purposes of LR at 2/4/7/10-mark depths (24
+  papers -- most examined topic in the unit)\, steps in a LR (5-step and 7-
+ step versions)\, referencing/plagiarism/APA/MLA/et al.\, empirical vs hist
+ orical literature.
+END:VEVENT
+BEGIN:VEVENT
+UID:kabu-retake-2026-027@francis-local
+DTSTAMP:20260824T000000Z
+DTSTART;TZID=Africa/Nairobi:20260909T060000
+DTEND;TZID=Africa/Nairobi:20260909T071500
+SUMMARY:Catch-up: weakest topic from Mon-Tue
+DESCRIPTION:Buffer slot -- revisit whichever of PHYS/BIBL/COMP/COMS from Mo
+ n/Tue needs reinforcing. Not a new unit.
+END:VEVENT
+BEGIN:VEVENT
+UID:kabu-retake-2026-028@francis-local
+DTSTAMP:20260824T000000Z
+DTSTART;TZID=Africa/Nairobi:20260909T193000
+DTEND;TZID=Africa/Nairobi:20260909T204500
+SUMMARY:BIBL: Paul I -- the big letters
+DESCRIPTION:Sec7 Wk6: A17 (four-fold classification + occasion of each lett
+ er)\, A5 (1 Corinthians problems+solutions -- 23/35\, the 12-row table col
+ d\, incl. 4+4 divisions/incest split)\, A20 (Romans salvation terms)\, A51
+  (outcomes of salvation)\, A34 (Galatians)\, A50 (grace not works).
+END:VEVENT
+BEGIN:VEVENT
+UID:kabu-retake-2026-029@francis-local
+DTSTAMP:20260824T000000Z
+DTSTART;TZID=Africa/Nairobi:20260910T060000
+DTEND;TZID=Africa/Nairobi:20260910T071500
+SUMMARY:PHYS: BJT biasing & load lines I
+DESCRIPTION:Sec7 Wk6: fixed/base bias\, derive I_C=beta(V_CC-V_BE)/R_B + in
+ stability proof in full (incl. V_BE=7V typo handling). Full solve of Sec4.
+ 4 (beta=100 and beta=150)\, load-line construction + Q-point plotting\, sa
+ turation design.
+END:VEVENT
+BEGIN:VEVENT
+UID:kabu-retake-2026-030@francis-local
+DTSTAMP:20260824T000000Z
+DTSTART;TZID=Africa/Nairobi:20260910T193000
+DTEND;TZID=Africa/Nairobi:20260910T204500
+SUMMARY:COMS: public speaking I -- speaker\, speech\, delivery
+DESCRIPTION:Sec7 Wk6: qualities of a good speaker + significance of public 
+ speaking incl. self-esteem sub-question (17 papers combined)\, conversatio
+ n vs public speech 10-row table\, verbal delivery aspects (rate/volume/pit
+ ch/articulation/pauses)\, methods of introducing a speech + functions\, mo
+ des of delivery.
+END:VEVENT
+BEGIN:VEVENT
+UID:kabu-retake-2026-031@francis-local
+DTSTAMP:20260824T000000Z
+DTSTART;TZID=Africa/Nairobi:20260911T060000
+DTEND;TZID=Africa/Nairobi:20260911T071500
+SUMMARY:COMP: normalization
+DESCRIPTION:Sec7 Wk6: functional dependency (full/partial/transitive)\, 1NF
+ /2NF/3NF definitions + anomalies removed. Hand-work all 4 tables twice: Co
+ urseNo (memorise 3 output relations)\, P4 Staffs (duplicate-tuple flag)\, 
+ P6 RegNo/Courses/Grades\, P9 Q5 1NF-violation theory. Finish with the PK/A
+ K/FK-identification step.
+END:VEVENT
+BEGIN:VEVENT
+UID:kabu-retake-2026-032@francis-local
+DTSTAMP:20260824T000000Z
+DTSTART;TZID=Africa/Nairobi:20260911T193000
+DTEND;TZID=Africa/Nairobi:20260911T204500
+SUMMARY:Flashcard review: all 4 units
+DESCRIPTION:20-30 min per unit\, spaced repetition of this week's material.
+  No new content.
+END:VEVENT
+BEGIN:VEVENT
+UID:kabu-retake-2026-033@francis-local
+DTSTAMP:20260824T000000Z
+DTSTART;TZID=Africa/Nairobi:20260912T080000
+DTEND;TZID=Africa/Nairobi:20260912T120000
+SUMMARY:Wk3 Sat: BIBL Acts outline + PHYS Sec4.4 + COMP CourseNo + COMS LR 
+ answer
+DESCRIPTION:BIBL: Acts 1:8 three-stage outline with chapter ranges + ten-it
+ em Paul credentials list. PHYS: Sec4.4 both beta versions timed. COMP: Cou
+ rseNo decomposition from memory in under 15 min. COMS: 10-mark LR answer t
+ imed (12 min) + a composed speech introduction.
+END:VEVENT
+BEGIN:VEVENT
+UID:kabu-retake-2026-034@francis-local
+DTSTAMP:20260824T000000Z
+DTSTART;TZID=Africa/Nairobi:20260914T060000
+DTEND;TZID=Africa/Nairobi:20260914T071500
+SUMMARY:PHYS: BJT biasing & load lines II
+DESCRIPTION:Sec7 Wk7: voltage-divider bias -- Thevenin equivalent\, V_B(eq)
+ \, R_B(eq)\, I_C\, V_CE\, and why it's stable. Work the fully-numeric P2 t
+ emplate twice from a blank page. Multistage radio-amplifier method\, betaD
+ C-from-Figure-2 routine.
+END:VEVENT
+BEGIN:VEVENT
+UID:kabu-retake-2026-035@francis-local
+DTSTAMP:20260824T000000Z
+DTSTART;TZID=Africa/Nairobi:20260914T193000
+DTEND;TZID=Africa/Nairobi:20260914T204500
+SUMMARY:BIBL: Paul II -- prison\, pastoral\, eschatological
+DESCRIPTION:Sec7 Wk7: A33 (prison epistle themes\, household codes\, Phil 2
+ :5-8 'mind of Christ'\, Ephesians 'walk')\, A27 (Philemon+forgiveness)\, A
+ 28 (Pastorals -- why so named + leadership qualities)\, A13 (Second Coming
+  implications + 1-2 Thess)\, A30 (Colossian heresy)\, A38 (Titus)\, A48 (R
+ omans 12-13).
+END:VEVENT
+BEGIN:VEVENT
+UID:kabu-retake-2026-036@francis-local
+DTSTAMP:20260824T000000Z
+DTSTART;TZID=Africa/Nairobi:20260915T060000
+DTEND;TZID=Africa/Nairobi:20260915T071500
+SUMMARY:COMP: SQL -- DDL & recurring schemas
+DESCRIPTION:Sec7 Wk7: CREATE DATABASE/TABLE with datatypes/PK/FK/NOT NULL/U
+ NIQUE/CHECK/DEFAULT\; ALTER TABLE\; DROP\; TRUNCATE vs DELETE. Write from 
+ memory\, timed: SALESPERSON+ORDERS\, Suppliers/Parts/Catalog\, EMPLOYEE/ST
+ UDENT\, Library BOOK/PUBLISHER (parent-first order)\, P9 teams table\, use
+ rs table with SHA-length justification.
+END:VEVENT
+BEGIN:VEVENT
+UID:kabu-retake-2026-037@francis-local
+DTSTAMP:20260824T000000Z
+DTSTART;TZID=Africa/Nairobi:20260915T193000
+DTEND;TZID=Africa/Nairobi:20260915T204500
+SUMMARY:COMS: public speaking II -- non-verbals\, aids\, occasions
+DESCRIPTION:Sec7 Wk7: non-verbal communication significance (3-pt and 5-pt 
+ versions) + 6 functions + named cues (20 papers)\, types of gestures (5 ca
+ tegories\, 8 papers). PODIUM PANIC/STAGE FRIGHT -- most-examined single it
+ em in the unit (25 papers)\, over-learn it. Visual/audio-visual aids\, spe
+ ech conclusions\, award-ceremony speeches.
+END:VEVENT
+BEGIN:VEVENT
+UID:kabu-retake-2026-038@francis-local
+DTSTAMP:20260824T000000Z
+DTSTART;TZID=Africa/Nairobi:20260916T060000
+DTEND;TZID=Africa/Nairobi:20260916T071500
+SUMMARY:Catch-up: weakest topic from Mon-Tue
+DESCRIPTION:Buffer slot -- revisit whichever of PHYS/BIBL/COMP/COMS from Mo
+ n/Tue needs reinforcing. Not a new unit.
+END:VEVENT
+BEGIN:VEVENT
+UID:kabu-retake-2026-039@francis-local
+DTSTAMP:20260824T000000Z
+DTSTART;TZID=Africa/Nairobi:20260916T193000
+DTEND;TZID=Africa/Nairobi:20260916T204500
+SUMMARY:BIBL: General Epistles\, Revelation\, false teachers (HEAVIEST WEEK
+ )
+DESCRIPTION:Sec7 Wk8 -- give this extra time\, 3 Tier-1 archetypes live her
+ e: A4 (James genuine faith -- 21/35\, at 6/8/10/12 marks)\, A19 (1 Peter o
+ n suffering incl. P34's 5-step version)\, A3 (Hebrews superiority -- 17/35
+ \, angels/prophets-Moses/Joshua-sacrifices/priesthood structure)\, A6 (fal
+ se teachers -- characteristics/damages/causes/how to guard\, 22/35)\, A29 
+ (marks of a cult\, Shakahola)\, A42 (Jude)\, A41 (1 John)\, A22 (Revelatio
+ n's 4 approaches + millennial views)\, A47 (Genesis-Revelation).
+END:VEVENT
+BEGIN:VEVENT
+UID:kabu-retake-2026-040@francis-local
+DTSTAMP:20260824T000000Z
+DTSTART;TZID=Africa/Nairobi:20260917T060000
+DTEND;TZID=Africa/Nairobi:20260917T071500
+SUMMARY:PHYS: FETs + the figure sweep
+DESCRIPTION:Sec7 Wk8: JFET structure/gate control/drain characteristics (4 
+ labelled regions)/transfer curve/unipolarity\, depletion vs enhancement MO
+ SFET\, FET-vs-BJT list. Drill Sec4.18(a)(b)(c). THEN: open all 18 original
+  paper files\, transcribe every component value/waveform onto one sheet\, 
+ redo Sec4.4/4.6/4.7/4.9/4.11/4.13/4.17 with the real numbers (Sec6 figure 
+ sweep).
+END:VEVENT
+BEGIN:VEVENT
+UID:kabu-retake-2026-041@francis-local
+DTSTAMP:20260824T000000Z
+DTSTART;TZID=Africa/Nairobi:20260917T193000
+DTEND;TZID=Africa/Nairobi:20260917T204500
+SUMMARY:COMS: interviews + objective-bank consolidation
+DESCRIPTION:Sec7 Wk8: interview preparation -- ten considerations (18 paper
+ s)\, qualities looked for in an interviewee + things to avoid\, roles of i
+ nterviewer/interviewee\, types of interviews\, the 3-phase interview proce
+ ss (10-mark essay). Consolidate the objective-test answer bank. 40-min ins
+ urance pass on SQ3R (2008/09-only material).
+END:VEVENT
+BEGIN:VEVENT
+UID:kabu-retake-2026-042@francis-local
+DTSTAMP:20260824T000000Z
+DTSTART;TZID=Africa/Nairobi:20260918T060000
+DTEND;TZID=Africa/Nairobi:20260918T071500
+SUMMARY:COMP: SQL -- DML\, functions\, joins\, views
+DESCRIPTION:Sec7 Wk8: SELECT/WHERE/AND/IN/BETWEEN (inclusive-endpoint trap)
+ /LIKE (wildcards+collation)/IS NULL/DISTINCT/ORDER BY\; aggregates COUNT/S
+ UM/AVG/MAX/MIN + GROUP BY/HAVING\; subqueries (IN/NOT IN/NOT EXISTS) + ant
+ i-join\; INSERT/UPDATE/DELETE\; joins\; CREATE VIEW + 5 merits. Drill actu
+ al result sets\, not just queries.
+END:VEVENT
+BEGIN:VEVENT
+UID:kabu-retake-2026-043@francis-local
+DTSTAMP:20260824T000000Z
+DTSTART;TZID=Africa/Nairobi:20260918T193000
+DTEND;TZID=Africa/Nairobi:20260918T204500
+SUMMARY:Flashcard review: all 4 units
+DESCRIPTION:20-30 min per unit\, spaced repetition of this week's material.
+  No new content.
+END:VEVENT
+BEGIN:VEVENT
+UID:kabu-retake-2026-044@francis-local
+DTSTAMP:20260824T000000Z
+DTSTART;TZID=Africa/Nairobi:20260919T080000
+DTEND;TZID=Africa/Nairobi:20260919T120000
+SUMMARY:Wk4 Sat: BIBL Hebrews+James+FalseTeachers + PHYS Sec4.18 + COMP res
+ ult sets + COMS stage-fright
+DESCRIPTION:BIBL: Hebrews\, James\, and False Teachers all written at 12 ma
+ rks\, self-marked at 2 marks/point. PHYS: Sec4.18 set + figure-sweep sheet
+  started. COMP: result-set drills (Module LIKE %S\, AVG(FeeBalance)=10\,54
+ 5.00\, DISTINCT-salary table\, 5% increments 47\,943/56\,700/36\,645\, emp
+ ty P4 natural join). COMS: 12-mark stage-fright answer + 10-mark non-verba
+ l-significance answer\, both timed.
+END:VEVENT
+BEGIN:VEVENT
+UID:kabu-retake-2026-045@francis-local
+DTSTAMP:20260824T000000Z
+DTSTART;TZID=Africa/Nairobi:20260921T060000
+DTEND;TZID=Africa/Nairobi:20260921T071500
+SUMMARY:PHYS: loose ends
+DESCRIPTION:Sec7 Wk9: dark-activated relay\, op-amp block\, 20-mark applica
+ tions essay\, six-computer-parts answer\, transistor-characteristics exper
+ iment\, half- vs full-wave comparison essay.
+END:VEVENT
+BEGIN:VEVENT
+UID:kabu-retake-2026-046@francis-local
+DTSTAMP:20260824T000000Z
+DTSTART;TZID=Africa/Nairobi:20260921T193000
+DTEND;TZID=Africa/Nairobi:20260921T204500
+SUMMARY:BIBL: application archetypes + leftovers
+DESCRIPTION:Sec7 Wk9: A10 (why study NT Survey)\, A11 (career/integrity/pro
+ fessionalism lessons\, book named every time)\, A14 (worldview -- 4 charac
+ teristics\, secular vs Christian\, areas affected)\, A35 (Fruit of the Spi
+ rit at work)\, A52 (necessity of the church)\, A53 (NT vs opposing worldvi
+ ews). Quick pass on Tier 3-4 leftovers: A44\, A37\, A40\, A39\, A46.
+END:VEVENT
+BEGIN:VEVENT
+UID:kabu-retake-2026-047@francis-local
+DTSTAMP:20260824T000000Z
+DTSTART;TZID=Africa/Nairobi:20260922T060000
+DTEND;TZID=Africa/Nairobi:20260922T071500
+SUMMARY:COMP: peripheral topics + figure-gap chores
+DESCRIPTION:Sec7 Wk9: DFD symbols + Kabarak e-voting context diagram\, tran
+ sactions/ACID/COMMIT-ROLLBACK/isolation/locks\, database security threats+
+ controls\, OO modelling benefits/weaknesses\, MySQL schema objects. THEN e
+ xecute the Sec6 action item: open P7 and P9\, copy the 5 missing figures (
+ Alice's ERD\, P9's ERD\, P9's Match fragment\, P9's Employees Details extr
+ act\, P9 Q5 table) onto one sheet.
+END:VEVENT
+BEGIN:VEVENT
+UID:kabu-retake-2026-048@francis-local
+DTSTAMP:20260824T000000Z
+DTSTART;TZID=Africa/Nairobi:20260922T193000
+DTEND;TZID=Africa/Nairobi:20260922T204500
+SUMMARY:COMS: consolidation / self-test
+DESCRIPTION:Review Weeks 1-4 material across research foundations\, formula
+ tion\, methodology and literature review. Start P39 early if ahead of sche
+ dule.
+END:VEVENT
+BEGIN:VEVENT
+UID:kabu-retake-2026-049@francis-local
+DTSTAMP:20260824T000000Z
+DTSTART;TZID=Africa/Nairobi:20260923T060000
+DTEND;TZID=Africa/Nairobi:20260923T071500
+SUMMARY:Catch-up: weakest topic from Mon-Tue
+DESCRIPTION:Buffer slot -- revisit whichever of PHYS/BIBL/COMP/COMS from Mo
+ n/Tue needs reinforcing. Not a new unit.
+END:VEVENT
+BEGIN:VEVENT
+UID:kabu-retake-2026-050@francis-local
+DTSTAMP:20260824T000000Z
+DTSTART;TZID=Africa/Nairobi:20260923T193000
+DTEND;TZID=Africa/Nairobi:20260923T204500
+SUMMARY:BIBL: Sec6 file-opening chores
+DESCRIPTION:Open P14/P17/P23/P25 (books 6857/7853/12652/13668) -- duplicate
+ d/mispasted question blocks\, determine the real ordering (treat all alter
+ natives as live examinable in the meantime). Spot-check mark values in P15
+ /P26/P27/P29/P33 -- monospace-converted with hard-wrapped mark figures and
+  a few split words. Also confirm P13 stops at end of BIBL 120 Q5 before th
+ e BIBL 210/BIBL 412 material starts.
+END:VEVENT
+BEGIN:VEVENT
+UID:kabu-retake-2026-051@francis-local
+DTSTAMP:20260824T000000Z
+DTSTART;TZID=Africa/Nairobi:20260924T060000
+DTEND;TZID=Africa/Nairobi:20260924T071500
+SUMMARY:PHYS: consolidation / self-test
+DESCRIPTION:Review Weeks 1-4 across semiconductors\, pn junction\, diodes/r
+ ectifiers\, BJT fundamentals+biasing. Repair weakest archetypes.
+END:VEVENT
+BEGIN:VEVENT
+UID:kabu-retake-2026-052@francis-local
+DTSTAMP:20260824T000000Z
+DTSTART;TZID=Africa/Nairobi:20260924T193000
+DTEND;TZID=Africa/Nairobi:20260924T204500
+SUMMARY:COMS: consolidation / self-test
+DESCRIPTION:Continue consolidation\; final pass on the objective-test answe
+ r bank (empirical/False\, snowball not probability\, gestures not verbal\,
+  hypothesis=tentative testable statement\, interviews=primary source\, val
+ idity!=consistency\, etc.).
+END:VEVENT
+BEGIN:VEVENT
+UID:kabu-retake-2026-053@francis-local
+DTSTAMP:20260824T000000Z
+DTSTART;TZID=Africa/Nairobi:20260925T060000
+DTEND;TZID=Africa/Nairobi:20260925T071500
+SUMMARY:COMP: consolidation / self-test
+DESCRIPTION:Re-attempt the 4 ER scenarios and all 4 normalization tables co
+ ld\, no notes.
+END:VEVENT
+BEGIN:VEVENT
+UID:kabu-retake-2026-054@francis-local
+DTSTAMP:20260824T000000Z
+DTSTART;TZID=Africa/Nairobi:20260925T193000
+DTEND;TZID=Africa/Nairobi:20260925T204500
+SUMMARY:Flashcard review: all 4 units
+DESCRIPTION:20-30 min per unit\, spaced repetition of this week's material.
+  No new content.
+END:VEVENT
+BEGIN:VEVENT
+UID:kabu-retake-2026-055@francis-local
+DTSTAMP:20260824T000000Z
+DTSTART;TZID=Africa/Nairobi:20260926T080000
+DTEND;TZID=Africa/Nairobi:20260926T120000
+SUMMARY:Wk5 Sat: Free/buffer -- finish figure sweep + figure-gap chores
+DESCRIPTION:Catch-up day. Priority: finish PHYS's 18-file figure sweep and 
+ COMP's P7/P9 figure-gap sheet if not already done -- both are needed befor
+ e the practice phase starts next week.
+END:VEVENT
+BEGIN:VEVENT
+UID:kabu-retake-2026-056@francis-local
+DTSTAMP:20260824T000000Z
+DTSTART;TZID=Africa/Nairobi:20260928T060000
+DTEND;TZID=Africa/Nairobi:20260928T080000
+SUMMARY:PHYS timed: P18 (14/04/2026)\, 2h closed book
+DESCRIPTION:Sit under strict exam conditions. Mark against Sec4 and Sec5 of
+  PHYS_120_Revision_Guide.md. Log every archetype that dropped marks.
+END:VEVENT
+BEGIN:VEVENT
+UID:kabu-retake-2026-057@francis-local
+DTSTAMP:20260824T000000Z
+DTSTART;TZID=Africa/Nairobi:20260929T060000
+DTEND;TZID=Africa/Nairobi:20260929T080000
+SUMMARY:COMP timed: P9 (Aug 2024)\, 2h closed book
+DESCRIPTION:Newest paper\, likeliest template for the retake. Mark against 
+ Sec4/Sec5/Sec6.
+END:VEVENT
+BEGIN:VEVENT
+UID:kabu-retake-2026-058@francis-local
+DTSTAMP:20260824T000000Z
+DTSTART;TZID=Africa/Nairobi:20260930T060000
+DTEND;TZID=Africa/Nairobi:20260930T080000
+SUMMARY:BIBL timed: P34 (04/12/2025)\, 2h closed book
+DESCRIPTION:Recent\, well-formed December/Third-Semester paper -- the sitti
+ ng closest to an October retake. Mark strictly against Sec5\, 2 marks per 
+ substantive point with a Scripture reference.
+END:VEVENT
+BEGIN:VEVENT
+UID:kabu-retake-2026-059@francis-local
+DTSTAMP:20260824T000000Z
+DTSTART;TZID=Africa/Nairobi:20261001T060000
+DTEND;TZID=Africa/Nairobi:20261001T080000
+SUMMARY:COMS timed: P39 (2/12/2025\, old curriculum)\, 2h closed book
+DESCRIPTION:Recent\, complete\, well-formed\; Q1 is a perfect cross-section
+  of Tier 1. Mark against Sec5.
+END:VEVENT
+BEGIN:VEVENT
+UID:kabu-retake-2026-060@francis-local
+DTSTAMP:20260824T000000Z
+DTSTART;TZID=Africa/Nairobi:20261002T193000
+DTEND;TZID=Africa/Nairobi:20261002T213000
+SUMMARY:Mark this week's 4 timed papers
+DESCRIPTION:Mark P18 (PHYS)\, P9 (COMP)\, P34 (BIBL)\, P39 (COMS) against e
+ ach guide's answer key. Build one weak-archetype list per unit -- this dri
+ ves next week's repair session.
+END:VEVENT
+BEGIN:VEVENT
+UID:kabu-retake-2026-061@francis-local
+DTSTAMP:20260824T000000Z
+DTSTART;TZID=Africa/Nairobi:20261003T080000
+DTEND;TZID=Africa/Nairobi:20261003T120000
+SUMMARY:Wk6 Sat: Repair session -- dropped-mark archetypes
+DESCRIPTION:Repair only what was dropped this week across all 4 units. Do n
+ ot re-study what already scored full marks.
+END:VEVENT
+BEGIN:VEVENT
+UID:kabu-retake-2026-062@francis-local
+DTSTAMP:20260824T000000Z
+DTSTART;TZID=Africa/Nairobi:20261005T060000
+DTEND;TZID=Africa/Nairobi:20261005T080000
+SUMMARY:PHYS timed: P16 (30/07/2025) or P17 (03/12/2025)
+DESCRIPTION:Pick whichever matches your stream\; part-time/B.Ed candidates 
+ sit P12 instead. 2h closed book. Mark and update the weak-archetype list.
+END:VEVENT
+BEGIN:VEVENT
+UID:kabu-retake-2026-063@francis-local
+DTSTAMP:20260824T000000Z
+DTSTART;TZID=Africa/Nairobi:20261006T060000
+DTEND;TZID=Africa/Nairobi:20261006T080000
+SUMMARY:COMP timed: P6 (Apr 2023) or P7 (Aug 2022)
+DESCRIPTION:Pick per your unit-code lineage. 2h closed book. These two cove
+ r the full L-A archetype set.
+END:VEVENT
+BEGIN:VEVENT
+UID:kabu-retake-2026-064@francis-local
+DTSTAMP:20260824T000000Z
+DTSTART;TZID=Africa/Nairobi:20261007T060000
+DTEND;TZID=Africa/Nairobi:20261007T080000
+SUMMARY:BIBL timed: P36 (Third Sem 2025)
+DESCRIPTION:2h closed book. Demands Acts 1:8/Holy Spirit/Gentile mission at
+  10 marks and Corinth at 12 -- check you can sustain that length.
+END:VEVENT
+BEGIN:VEVENT
+UID:kabu-retake-2026-065@francis-local
+DTSTAMP:20260824T000000Z
+DTSTART;TZID=Africa/Nairobi:20261008T060000
+DTEND;TZID=Africa/Nairobi:20261008T080000
+SUMMARY:COMS timed: P26 (20/08/2024)
+DESCRIPTION:2h closed book. 30+40 format with the objectives/data-collectio
+ n formulation question in Section B.
+END:VEVENT
+BEGIN:VEVENT
+UID:kabu-retake-2026-066@francis-local
+DTSTAMP:20260824T000000Z
+DTSTART;TZID=Africa/Nairobi:20261009T193000
+DTEND;TZID=Africa/Nairobi:20261009T213000
+SUMMARY:Mark this week's 4 timed papers
+DESCRIPTION:Mark P16/P17 (PHYS)\, P6/P7 (COMP)\, P36 (BIBL)\, P26 (COMS). U
+ pdate the weak-archetype list per unit.
+END:VEVENT
+BEGIN:VEVENT
+UID:kabu-retake-2026-067@francis-local
+DTSTAMP:20260824T000000Z
+DTSTART;TZID=Africa/Nairobi:20261010T080000
+DTEND;TZID=Africa/Nairobi:20261010T120000
+SUMMARY:Wk7 Sat: Repair session -- dropped-mark archetypes
+DESCRIPTION:Repair only this week's weak archetypes across all 4 units.
+END:VEVENT
+BEGIN:VEVENT
+UID:kabu-retake-2026-068@francis-local
+DTSTAMP:20260824T000000Z
+DTSTART;TZID=Africa/Nairobi:20261012T060000
+DTEND;TZID=Africa/Nairobi:20261012T080000
+SUMMARY:PHYS timed: P9 (part-time/B.Ed) or weakest-archetype set at exam pa
+ ce
+DESCRIPTION:If on the part-time/B.Ed stream\, sit P9\; otherwise repeat you
+ r weakest archetype set under 2h exam conditions. Mark and update the list
+ .
+END:VEVENT
+BEGIN:VEVENT
+UID:kabu-retake-2026-069@francis-local
+DTSTAMP:20260824T000000Z
+DTSTART;TZID=Africa/Nairobi:20261013T060000
+DTEND;TZID=Africa/Nairobi:20261013T080000
+SUMMARY:COMP timed: P5/P8 (2022 Fundamentals) or P3 (Apr 2021)
+DESCRIPTION:Sit P5 or P8 if your code is COMP 121/BBIT 121/INTE 121\, other
+ wise P3. 2h closed book.
+END:VEVENT
+BEGIN:VEVENT
+UID:kabu-retake-2026-070@francis-local
+DTSTAMP:20260824T000000Z
+DTSTART;TZID=Africa/Nairobi:20261014T060000
+DTEND;TZID=Africa/Nairobi:20261014T080000
+SUMMARY:BIBL timed: P38 (16/04/2026)
+DESCRIPTION:2h closed book. Most recent degree paper -- best proxy for curr
+ ent examiner style (applied\, 'propose/reflect/respond' verbs).
+END:VEVENT
+BEGIN:VEVENT
+UID:kabu-retake-2026-071@francis-local
+DTSTAMP:20260824T000000Z
+DTSTART;TZID=Africa/Nairobi:20261015T060000
+DTEND;TZID=Africa/Nairobi:20261015T080000
+SUMMARY:COMS timed: P32 or P35 ('P28 family')
+DESCRIPTION:2h closed book. Structurally different -- many small Section A 
+ items\; exposes short-definition gaps.
+END:VEVENT
+BEGIN:VEVENT
+UID:kabu-retake-2026-072@francis-local
+DTSTAMP:20260824T000000Z
+DTSTART;TZID=Africa/Nairobi:20261016T193000
+DTEND;TZID=Africa/Nairobi:20261016T213000
+SUMMARY:Mark this week's 4 timed papers
+DESCRIPTION:Mark P9/weakest-set (PHYS)\, P5/P8/P3 (COMP)\, P38 (BIBL)\, P32
+ /P35 (COMS). Update the weak-archetype list.
+END:VEVENT
+BEGIN:VEVENT
+UID:kabu-retake-2026-073@francis-local
+DTSTAMP:20260824T000000Z
+DTSTART;TZID=Africa/Nairobi:20261017T080000
+DTEND;TZID=Africa/Nairobi:20261017T120000
+SUMMARY:Wk8 Sat: COMS format-switch drill (P43+P40) + figure-sheet check
+DESCRIPTION:Sit P43 and P40 (both April 2026\, CBE) -- 20+20 format\, halve
+ d marks. Practise cutting Week 1-8 answers to smaller mark values without 
+ losing structure -- over-writing a 4-mark question is the commonest way to
+  run out of time. Also: final check that PHYS's figure-sweep sheet and COM
+ P's P7/P9 figure sheet are fully done.
+END:VEVENT
+BEGIN:VEVENT
+UID:kabu-retake-2026-074@francis-local
+DTSTAMP:20260824T000000Z
+DTSTART;TZID=Africa/Nairobi:20261019T060000
+DTEND;TZID=Africa/Nairobi:20261019T080000
+SUMMARY:Wk9 Mon: Timed paper (weakest unit) or targeted repair
+DESCRIPTION:One more timed paper only for whichever unit still has a live w
+ eak-archetype list -- rotate by need. Otherwise targeted repair only. No n
+ ew content. COMS optional: P34 or P30 as an online/objective mock if regis
+ tered online.
+END:VEVENT
+BEGIN:VEVENT
+UID:kabu-retake-2026-075@francis-local
+DTSTAMP:20260824T000000Z
+DTSTART;TZID=Africa/Nairobi:20261020T060000
+DTEND;TZID=Africa/Nairobi:20261020T080000
+SUMMARY:Wk9 Tue: Timed paper (weakest unit) or targeted repair
+DESCRIPTION:One more timed paper only for whichever unit still has a live w
+ eak-archetype list -- rotate by need. Otherwise targeted repair only. No n
+ ew content. COMS optional: P34 or P30 as an online/objective mock if regis
+ tered online.
+END:VEVENT
+BEGIN:VEVENT
+UID:kabu-retake-2026-076@francis-local
+DTSTAMP:20260824T000000Z
+DTSTART;TZID=Africa/Nairobi:20261021T060000
+DTEND;TZID=Africa/Nairobi:20261021T080000
+SUMMARY:Wk9 Wed: Timed paper (weakest unit) or targeted repair
+DESCRIPTION:One more timed paper only for whichever unit still has a live w
+ eak-archetype list -- rotate by need. Otherwise targeted repair only. No n
+ ew content. COMS optional: P34 or P30 as an online/objective mock if regis
+ tered online.
+END:VEVENT
+BEGIN:VEVENT
+UID:kabu-retake-2026-077@francis-local
+DTSTAMP:20260824T000000Z
+DTSTART;TZID=Africa/Nairobi:20261022T193000
+DTEND;TZID=Africa/Nairobi:20261022T210000
+SUMMARY:Wk9 Thu: Final skim -- all 4 units' final-review lists
+DESCRIPTION:PHYS_120: beta=139\, V_bi + n_i flag\, Shockley 5.8mA/10fA\, Se
+ c4.4 chain\, depletion layer\, p-type\, regions table\, FET vs BJT\, recti
+ fier formula table\, symbol set. || COMP_124: three-level architecture\, C
+ ourseNo 2NF decomposition\, Suppliers/Parts/Catalog queries\, integrity co
+ nstraints\, four ER scenarios\; answer SQL last in Section A\; name-and-as
+ sume on any impossible printed data. || BIBL_120: book chart\, resurrectio
+ n 9-point list\, 1 Corinthians 12-row table\, Hebrews structure\, James ge
+ nuine-faith points\, false-teachers list\, Acts 1:8 outline. || COMS_120: 
+ stage-fright 12 remedies\, non-verbal significance\, sampling taxonomy\, e
+ thics 5-point answer\, LR importance\, research-process sequence\, objecti
+ ve-bank one-liners.
+END:VEVENT
+BEGIN:VEVENT
+UID:kabu-retake-2026-078@francis-local
+DTSTAMP:20260824T000000Z
+DTSTART;TZID=Africa/Nairobi:20261024T080000
+DTEND;TZID=Africa/Nairobi:20261024T100000
+SUMMARY:Wk9 Sat: Final light review only -- no new material
+DESCRIPTION:Light review only. No new material. Sleep and logistics take pr
+ iority over cramming.
+END:VEVENT
+BEGIN:VEVENT
+UID:kabu-retake-2026-079@francis-local
+DTSTAMP:20260824T000000Z
+DTSTART;VALUE=DATE:20261001
+DTEND;VALUE=DATE:20261002
+SUMMARY:Supp/Special exam application window OPENS -- submit today\, don't 
+ wait
+DESCRIPTION:From Kabarak Registrar memo dated 24 Aug 2026. Application wind
+ ow: 1-16 Oct 2026.
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Supp/Special exam application window OPENS -- submit today\, do
+ n't wait
+TRIGGER:-P1D
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Supp/Special exam application window OPENS -- submit today\, do
+ n't wait
+TRIGGER:-PT1H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:kabu-retake-2026-080@francis-local
+DTSTAMP:20260824T000000Z
+DTSTART;VALUE=DATE:20261009
+DTEND;VALUE=DATE:20261010
+SUMMARY:LAST DAY: missing-marks complaints + credit transfer + project/atta
+ chment reports (graduating class)
+DESCRIPTION:From Kabarak Registrar memo dated 24 Aug 2026.
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:LAST DAY: missing-marks complaints + credit transfer + project/
+ attachment reports (graduating class)
+TRIGGER:-P1D
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:LAST DAY: missing-marks complaints + credit transfer + project/
+ attachment reports (graduating class)
+TRIGGER:-PT1H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:kabu-retake-2026-081@francis-local
+DTSTAMP:20260824T000000Z
+DTSTART;VALUE=DATE:20261016
+DTEND;VALUE=DATE:20261017
+SUMMARY:Supp/Special exam application CLOSES -- CONFIRM submitted
+DESCRIPTION:From Kabarak Registrar memo dated 24 Aug 2026. Application wind
+ ow: 1-16 Oct 2026.
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Supp/Special exam application CLOSES -- CONFIRM submitted
+TRIGGER:-P1D
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Supp/Special exam application CLOSES -- CONFIRM submitted
+TRIGGER:-PT1H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:kabu-retake-2026-082@francis-local
+DTSTAMP:20260824T000000Z
+DTSTART;VALUE=DATE:20261023
+DTEND;VALUE=DATE:20261024
+SUMMARY:Admin/buffer: fee balance check + exam room/seat details
+DESCRIPTION:Confirm fee balance is on track (deadline 13 Aug - 13 Nov 2026)
+ \; full clearance needed by 30 Nov 2026 to graduate. Check exam room/seat 
+ details once published.
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Admin/buffer: fee balance check + exam room/seat details
+TRIGGER:-P1D
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Admin/buffer: fee balance check + exam room/seat details
+TRIGGER:-PT1H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:kabu-retake-2026-083@francis-local
+DTSTAMP:20260824T000000Z
+DTSTART;VALUE=DATE:20261026
+DTEND;VALUE=DATE:20261027
+RRULE:FREQ=DAILY;COUNT=5
+SUMMARY:Kabu Retake -- per-paper day TBC (email exams office)
+DESCRIPTION:Placeholder block for exam week 26-30 Oct 2026. Replace with pe
+ r-paper events once the official per-unit exam timetable is published.
+END:VEVENT
+END:VCALENDAR
